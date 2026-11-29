@@ -1,10 +1,17 @@
-"""Deterministic regex/heading baseline evaluator for the rubric items."""
+"""Deterministic regex/heading baseline evaluator for the rubric items.
+
+Versions: v1 (2026-11-15/16) - regex/heading rules below. v1.1 (2026-11-29) - identical rules plus
+the suspect-parse guard: when the parse is suspect (parse_flag in PARSE_SUSPECT_FLAGS, see
+parsing/diagnostics.py) a `not_reported` decision becomes `uncertain`, because absence of a match
+in a failed or partial text extraction is not evidence of absence. No hyperparameters, no training.
+"""
 
 import re
 
 from emnlp_audit.evaluators.compliance import derive_compliance, policy_applies
+from emnlp_audit.parsing.diagnostics import PARSE_SUSPECT_FLAGS, parse_flag_of
 
-EVALUATOR_NAME = "rule_baseline_v1"
+EVALUATOR_NAME = "rule_baseline_v1.1"
 
 LIM_HEADING = re.compile(
     r"(?:^|\n)\s*(?:\d+\.?\s*)?(Limitations(?:\s+and\s+[^\n]{1,30})?)\s*\n([^\n]{20,400})", re.I | re.S
@@ -47,7 +54,7 @@ def find_page_for_offset(text: str, offset: int) -> str:
 
 
 def _record(paper: dict, item_id: str, pol_applies: bool, prac_applies, ev_status: str,
-            compliance: str, quote: str, loc: str) -> dict:
+            compliance: str, quote: str, loc: str, parse_flag: str = "ok") -> dict:
     return {
         "anthology_id": paper["anthology_id"],
         "year": int(paper["year"]),
@@ -59,6 +66,7 @@ def _record(paper: dict, item_id: str, pol_applies: bool, prac_applies, ev_statu
         "derived_compliance": compliance,
         "evidence_quote": quote.replace("\n", " "),
         "location": loc,
+        "parse_flag": parse_flag,
         "evaluator": EVALUATOR_NAME,
     }
 
@@ -66,10 +74,13 @@ def _record(paper: dict, item_id: str, pol_applies: bool, prac_applies, ev_statu
 def evaluate_paper(paper: dict, parsed: dict, rubric: dict) -> list[dict]:
     text = parsed.get("full_text", "") if parsed else ""
     year = int(paper["year"])
+    flag = parse_flag_of(parsed)
+    suspect = flag in PARSE_SUSPECT_FLAGS
 
     if not text:
         return [
-            _record(paper, item["item_id"], policy_applies(item, year), "uncertain", "uncertain", "Uncertain", "", "")
+            _record(paper, item["item_id"], policy_applies(item, year), "uncertain", "uncertain", "Uncertain", "", "",
+                    flag)
             for item in rubric["items"]
         ]
 
@@ -150,14 +161,19 @@ def evaluate_paper(paper: dict, parsed: dict, rubric: dict) -> list[dict]:
                 loc = find_page_for_offset(text, ai_match.start())
                 quote = ai_match.group(1).strip()
 
+        if suspect and ev_status == "not_reported":
+            ev_status = "uncertain"  # v1.1 suspect-parse guard
         compliance = derive_compliance(pol_applies, prac_applies, ev_status)
-        results.append(_record(paper, iid, pol_applies, prac_applies, ev_status, compliance, quote, loc))
+        results.append(_record(paper, iid, pol_applies, prac_applies, ev_status, compliance, quote, loc, flag))
 
     for ind in rubric.get("automatic_indicators", []):
         if ind["indicator_id"] == "A1_code_link":
             ev_status = "adequately_reported" if url_only else "not_reported"
+            if suspect and ev_status == "not_reported":
+                ev_status = "uncertain"
             loc = find_page_for_offset(text, url_only.start()) if url_only else ""
             quote = url_only.group(0).strip() if url_only else ""
-            results.append(_record(paper, "A1_code_link", False, True, ev_status, "Not applicable", quote, loc))
+            results.append(_record(paper, "A1_code_link", False, True, ev_status,
+                                   derive_compliance(False, True, ev_status), quote, loc, flag))
 
     return results

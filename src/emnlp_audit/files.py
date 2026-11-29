@@ -45,7 +45,14 @@ def load_rubric(version: str = paths.DEFAULT_RUBRIC_VERSION) -> dict:
 
 
 def load_sample(split: str) -> list[dict]:
+    """Return the papers of a frozen sample (list format of pilot_14 or {"metadata", "papers"})."""
     path = paths.sample_path(split)
     if not path.exists():
         raise SystemExit(f"Sample '{split}' not found at {path}. Run scripts/02_draw_sample.py first.")
-    return read_json(path)
+    obj = read_json(path)
+    return obj["papers"] if isinstance(obj, dict) else obj
+
+
+def load_sample_metadata(split: str) -> dict:
+    obj = read_json(paths.sample_path(split))
+    return obj.get("metadata", {}) if isinstance(obj, dict) else {}

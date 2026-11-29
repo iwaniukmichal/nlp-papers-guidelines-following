@@ -8,6 +8,8 @@ Writes config/policy_register/inventory_by_year.csv (strongest status per requir
 and prints a compact requirement x year matrix.
 """
 
+import _bootstrap  # noqa: F401  (puts src/ on sys.path)
+
 import argparse
 from collections import Counter
 

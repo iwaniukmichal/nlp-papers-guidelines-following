@@ -9,6 +9,8 @@ extraction, and record wayback_timestamp, retrieved_at, sha256 and local_path in
   --retext   no network: regenerate the .txt extractions from stored originals
 """
 
+import _bootstrap  # noqa: F401  (puts src/ on sys.path)
+
 import argparse
 import datetime as dt
 

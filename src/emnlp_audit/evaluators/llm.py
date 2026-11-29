@@ -1,23 +1,33 @@
-"""LLM evaluator (Gemini API): prompt construction, API call, quote verification.
+"""LLM evaluator (OpenRouter): input preparation, prompt construction, structured output schema,
+quote verification and conversion of the model's JSON into evaluation records.
 
-The API key is read only from the GEMINI_API_KEY environment variable and never stored on disk.
+The HTTP client is in `evaluators/openrouter.py`; settings are in config/llm.toml; the API key is
+read only from the OPENROUTER_API_KEY environment variable (or the gitignored repo-root .env) and is
+never stored on disk.
+
+Status post-processing (applied identically to every model):
+1. `adequately_reported` / `explicitly_reported_inadequate` without a quote that verifies verbatim in
+   the text the model saw -> `uncertain`.
+2. `not_reported` when the text was truncated at `max_paper_chars` -> `uncertain` (the evidence may
+   be in the cut tail).
+3. `not_reported` when the parse is suspect (parse_flag in PARSE_SUSPECT_FLAGS) -> `uncertain`.
+4. A response that is not valid JSON after all retries, or misses an item -> that item `uncertain`.
 """
 
 import hashlib
 import json
 import re
-import time
-import urllib.error
-import urllib.request
-from pathlib import Path
 
 from emnlp_audit import paths
-from emnlp_audit.evaluators.compliance import derive_compliance, policy_applies
+from emnlp_audit.evaluators.compliance import EVIDENCE_STATUSES, derive_compliance, policy_applies
+from emnlp_audit.parsing.anonymize import anonymize_metadata, anonymize_text
+from emnlp_audit.parsing.diagnostics import PARSE_SUSPECT_FLAGS, parse_flag_of
 
-DEFAULT_MODEL = "gemini-2.5-flash"
-DEFAULT_PROMPT = "llm_eval_v1.txt"
+PROVIDER = "openrouter"
+DEFAULT_PROMPT = "llm_eval_v2.txt"
 TEMPERATURE = 0.0
-MAX_PAPER_CHARS = 120_000  # longer texts are truncated (long appendices may be cut)
+MAX_PAPER_CHARS = 600_000  # default; the value used by a run comes from config/llm.toml
+CHARS_PER_TOKEN = 4.0  # dry-run heuristic; calibrated value is recorded in the dry-run report
 
 
 def load_prompt_template(name: str = DEFAULT_PROMPT) -> str:
@@ -28,7 +38,66 @@ def prompt_sha256(template: str) -> str:
     return hashlib.sha256(template.encode("utf-8")).hexdigest()
 
 
-def build_prompt(template: str, paper: dict, full_text: str, rubric: dict) -> str:
+def model_slug(model: str) -> str:
+    """Filesystem-safe model id for run ids: 'meta/muse-ember' -> 'meta--muse-ember'."""
+    return model.replace("/", "--").replace(":", "-")
+
+
+def response_json_schema(rubric: dict) -> dict:
+    """Strict JSON schema for OpenRouter structured outputs (one object per rubric item).
+
+    `practice_applies` is a string enum ("true"/"false"/"uncertain") rather than boolean-or-string,
+    because mixed-type unions are not supported by every provider's strict mode; it is converted
+    back to a boolean in `to_records`.
+    """
+    item_ids = [it["item_id"] for it in rubric["items"]]
+    return {
+        "type": "object",
+        "properties": {
+            "evaluations": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "item_id": {"type": "string", "enum": item_ids},
+                        "practice_applies": {"type": "string", "enum": ["true", "false", "uncertain"]},
+                        "evidence_status": {"type": "string", "enum": EVIDENCE_STATUSES},
+                        "evidence_quote": {"type": "string"},
+                        "location": {"type": "string"},
+                        "justification": {"type": "string"},
+                    },
+                    "required": ["item_id", "practice_applies", "evidence_status", "evidence_quote",
+                                 "location", "justification"],
+                    "additionalProperties": False,
+                },
+            }
+        },
+        "required": ["evaluations"],
+        "additionalProperties": False,
+    }
+
+
+def prepare_input(paper: dict, parsed: dict, max_chars: int = MAX_PAPER_CHARS, anonymize: bool = True) -> dict:
+    """Text and metadata the model will see: optional anonymisation, then truncation to max_chars."""
+    full_text = (parsed or {}).get("full_text", "") or ""
+    anon_info = None
+    meta = paper
+    if anonymize and full_text:
+        full_text, anon_info = anonymize_text(full_text, paper)
+        meta = anonymize_metadata(paper)
+    return {
+        "metadata": meta,
+        "input_text": full_text,  # after anonymisation, before truncation
+        "sent_text": full_text[:max_chars],
+        "input_chars": len(full_text),
+        "truncated": len(full_text) > max_chars,
+        "anonymized": bool(anonymize),
+        "anonymization": anon_info,
+        "parse_flag": parse_flag_of(parsed),
+    }
+
+
+def build_prompt(template: str, paper: dict, full_text: str, rubric: dict, max_chars: int = MAX_PAPER_CHARS) -> str:
     """Fill the frozen prompt template with paper metadata, rubric items and paper text."""
     return template.format(
         anthology_id=paper["anthology_id"],
@@ -36,62 +105,12 @@ def build_prompt(template: str, paper: dict, full_text: str, rubric: dict) -> st
         track=paper["track"],
         title=paper["title"],
         rubric_items=json.dumps(rubric["items"], indent=2, ensure_ascii=False),
-        paper_text=full_text[:MAX_PAPER_CHARS],
+        paper_text=full_text[:max_chars],
     )
 
 
-def call_gemini_api(prompt: str, api_key: str, model: str = DEFAULT_MODEL) -> tuple[dict, dict]:
-    """Call Gemini generateContent with temperature=0 and JSON response mime type."""
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": TEMPERATURE,
-            "responseMimeType": "application/json",
-        },
-    }
-    data = json.dumps(payload).encode("utf-8")
-
-    # Try standard Google AI Studio query-param key first, then Bearer header if token-formatted
-    urls_and_headers = [
-        (
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}",
-            {"Content-Type": "application/json"},
-        ),
-        (
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-            {"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"},
-        ),
-        (
-            f"https://aiplatform.googleapis.com/v1/publishers/google/models/{model}:generateContent?key={api_key}",
-            {"Content-Type": "application/json"},
-        ),
-    ]
-
-    last_err = None
-    for url, headers in urls_and_headers:
-        try:
-            t0 = time.time()
-            req = urllib.request.Request(url, data=data, headers=headers, method="POST")
-            with urllib.request.urlopen(req, timeout=90) as resp:
-                raw_resp = json.loads(resp.read().decode("utf-8"))
-            elapsed = round(time.time() - t0, 2)
-            text_out = (
-                raw_resp.get("candidates", [{}])[0]
-                .get("content", {})
-                .get("parts", [{}])[0]
-                .get("text", "{}")
-            )
-            usage = raw_resp.get("usageMetadata", {})
-            usage["latency_sec"] = elapsed
-            usage["model"] = model
-            return json.loads(text_out), usage
-        except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8", errors="ignore")
-            last_err = f"HTTP {e.code}: {err_body[:300]}"
-        except Exception as e:
-            last_err = str(e)
-
-    raise RuntimeError(f"Gemini API call failed across endpoints. Last error: {last_err}")
+def estimate_tokens(text: str, chars_per_token: float = CHARS_PER_TOKEN) -> int:
+    return int(round(len(text) / chars_per_token))
 
 
 _LIGATURES = str.maketrans({
@@ -170,20 +189,46 @@ def verify_quote_in_text(quote: str, full_text: str) -> bool:
     return True
 
 
-def to_records(paper: dict, response: dict, full_text: str, rubric: dict, model: str) -> list[dict]:
-    """Turn the raw LLM JSON response into one evaluation record per rubric item."""
+def _practice_applies(value):
+    if isinstance(value, bool):
+        return value
+    s = str(value).strip().lower()
+    if s == "true":
+        return True
+    if s == "false":
+        return False
+    return "uncertain"
+
+
+def to_records(paper: dict, response: dict | None, full_text: str, rubric: dict, model: str,
+               max_chars: int = MAX_PAPER_CHARS, parse_flag: str = "ok") -> list[dict]:
+    """Turn the raw LLM JSON response into one evaluation record per rubric item.
+
+    `full_text` is the text given to the model before truncation (anonymised if the run was);
+    quotes are verified against its first `max_chars` characters, i.e. exactly what the model saw.
+    """
     year = int(paper["year"])
-    eval_items = {e["item_id"]: e for e in response.get("evaluations", []) if "item_id" in e}
-    truncated = len(full_text) > MAX_PAPER_CHARS
-    evaluated_text = full_text[:MAX_PAPER_CHARS]
+    response = response if isinstance(response, dict) else {}
+    evaluations = response.get("evaluations", [])
+    eval_items = {e["item_id"]: e for e in evaluations if isinstance(e, dict) and "item_id" in e}
+    truncated = len(full_text) > max_chars
+    evaluated_text = full_text[:max_chars]
+    suspect = parse_flag in PARSE_SUSPECT_FLAGS
 
     records = []
     for item in rubric["items"]:
         iid = item["item_id"]
-        e = eval_items.get(iid, {})
+        e = eval_items.get(iid)
+        notes = []
+        if e is None:
+            e = {}
+            notes.append("[item missing from model response -> uncertain]")
         pol_applies = policy_applies(item, year)
-        prac_applies = e.get("practice_applies", True)
+        prac_applies = _practice_applies(e.get("practice_applies", "uncertain"))
         ev_status = e.get("evidence_status", "uncertain")
+        if ev_status not in EVIDENCE_STATUSES:
+            notes.append(f"[invalid status {ev_status!r} -> uncertain]")
+            ev_status = "uncertain"
         quote = (e.get("evidence_quote") or "").strip().replace("\n", " ")
         loc = (e.get("location") or "").strip()
         just = (e.get("justification") or "").strip().replace("\n", " ")
@@ -192,16 +237,17 @@ def to_records(paper: dict, response: dict, full_text: str, rubric: dict, model:
             quote_ok = bool(quote) and verify_quote_in_text(quote, evaluated_text)
             if not quote_ok:
                 ev_status = "uncertain"
-                just = f"{just} [Quote verification failed or missing quote -> uncertain]".strip()
+                notes.append("[Quote verification failed or missing quote -> uncertain]")
         else:
             quote_ok = verify_quote_in_text(quote, evaluated_text)
 
         if truncated and ev_status == "not_reported":
             ev_status = "uncertain"
-            just = (
-                f"{just} [Paper text truncated at {MAX_PAPER_CHARS} chars; "
-                f"absence in truncated tail cannot be ruled out -> uncertain]"
-            ).strip()
+            notes.append(f"[Paper text truncated at {max_chars} chars; absence in truncated tail "
+                         "cannot be ruled out -> uncertain]")
+        if suspect and ev_status == "not_reported":
+            ev_status = "uncertain"
+            notes.append(f"[Suspect parse ({parse_flag}); absence of evidence not trusted -> uncertain]")
 
         records.append({
             "anthology_id": paper["anthology_id"],
@@ -215,8 +261,9 @@ def to_records(paper: dict, response: dict, full_text: str, rubric: dict, model:
             "evidence_quote": quote,
             "quote_verified_in_text": quote_ok,
             "text_truncated": truncated,
+            "parse_flag": parse_flag,
             "location": loc,
-            "justification": just,
+            "justification": " ".join([just, *notes]).strip(),
             "evaluator": model,
         })
     return records

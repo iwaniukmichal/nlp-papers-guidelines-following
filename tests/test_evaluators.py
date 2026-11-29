@@ -4,7 +4,9 @@ from emnlp_audit.analysis.iaa import cohens_kappa
 from emnlp_audit.analysis.validation import iaa_and_validation_report, macro_f1
 from emnlp_audit.annotation.sheets import build_annotation_rows
 from emnlp_audit.corpus.sampling import draw_proportional_sample
-from emnlp_audit.evaluators.llm import MAX_PAPER_CHARS, to_records, verify_quote_in_text
+from emnlp_audit.evaluators.llm import to_records, verify_quote_in_text
+
+MAX_PAPER_CHARS = 120_000  # explicit cap for the truncation test (the run default comes from config/llm.toml)
 from emnlp_audit.parsing.checklist_strip import join_pages_without_checklist
 from emnlp_audit.parsing.pii import redact_emails
 
@@ -78,7 +80,7 @@ class QuoteVerificationTest(unittest.TestCase):
         }
         long_text = self.TEXT + (" " + "appendix text" * 10_000)
         self.assertGreater(len(long_text), MAX_PAPER_CHARS)
-        records = to_records(paper, response, long_text, rubric, "gemini-2.5-flash")
+        records = to_records(paper, response, long_text, rubric, "meta/muse-ember", max_chars=MAX_PAPER_CHARS)
         by_id = {r["item_id"]: r for r in records}
 
         # Unverified quote -> uncertain
@@ -136,7 +138,7 @@ class MetricsTest(unittest.TestCase):
         rep_adj = iaa_and_validation_report(grouped, evals, {("p2", "I1"): "not_reported"})
         self.assertEqual(rep_adj["I1"]["n_disagreements_pending_adjudication"], 0)
         self.assertEqual(rep_adj["I1"]["n_reference_resolved"], 2)
-        self.assertEqual(rep_adj["I1"]["llm_vs_human_macro_f1"], 1.0)
+        self.assertEqual(rep_adj["I1"]["evaluator_vs_reference_macro_f1"], 1.0)
 
     def test_proportional_sampling_and_balanced_pairs(self):
         papers = [

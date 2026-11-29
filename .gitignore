@@ -32,3 +32,14 @@ __pycache__/
 # Large or copyrighted pipeline artefacts (re-creatable with scripts/).
 /data/raw/
 /data/interim/
+
+# LaTeX build artifacts and scratch compile tests in docs/phase2/ (keep .tex, .bib, .sty, .bst, PDF).
+/docs/phase2/*.aux
+/docs/phase2/*.bbl
+/docs/phase2/*.blg
+/docs/phase2/*.log
+/docs/phase2/*.out
+/docs/phase2/*.fls
+/docs/phase2/*.fdb_latexmk
+/docs/phase2/*.synctex.gz
+/docs/phase2/_sota_test.*

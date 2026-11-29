@@ -39,6 +39,18 @@ Terminy: 18.11 nagranie na półmetek (SOTA + PoC) i termin pilotażowej anotacj
 - [x] Parser: proposal mówi Docling, a kod używa PyMuPDF. Ujednolicić kod albo proposal.
 
 ## 7. Raport z fazy 2 (2.12)
-- [ ] Deklaracja LLM: zebranie źródeł, szkic inwentarza i self-audyt (Claude), refactor kodu, ewaluator (Gemini).
+- [ ] Deklaracja LLM: zebranie źródeł, szkic inwentarza i self-audyt (Claude), refactor kodu i inżynieria fazy 2 (Claude), ewaluatory (pilot v1: Gemini 2.5 Flash przez Gemini API; faza 2: meta/muse-ember i deepseek/deepseek-v4.1-flash przez OpenRouter).
 - [ ] Tabela wkładu z godzinami.
 - [ ] Tabela 2 w proposalu: zaktualizować, jeśli zmienią się itemy.
+
+## 8. Inżynieria fazy 2 (29.11) — szczegóły: [docs/phase2/notes/engineering_report.md](docs/phase2/notes/engineering_report.md)
+- [x] Gemini API usunięte; klient OpenRouter (`evaluators/openrouter.py`), ustawienia w `config/llm.toml` (model, temperatura 0, seed, reasoning effort per model, routing ZDR / data_collection=deny, JSON schema), klucz w `.env` (`.env.example`).
+- [x] Anonimizacja wejścia LLM (tytuł, autorzy, afiliacje, id, stopka) domyślnie włączona; `--no-anonymize` do ablacji pamięci.
+- [x] Powtórzenia (`--repeats N`) + analiza stabilności (`scripts/10_stability.py`: flip rate, Fleiss kappa, głosowanie większościowe).
+- [x] Walidacja: bootstrap CI (warstwy rok×track), błędy per rok/okres, kierunek rozbieżności, kontrola cytatów, macierze pomyłek; nazwy metryk neutralne (`evaluator_vs_reference_*`).
+- [x] Diagnostyka parsowania + `parse_flag`; podejrzane parsowania -> `uncertain` (reguły i LLM).
+- [x] Próbki dev_70 (seed 43), test_140 (seed 44), eda_350 (seed 45) zamrożone, rozłączne; raport wycieków `results/leakage/`.
+- [x] Arkusze anotacji dev_70 (termin 16.12) i test_140 (termin roboczy 13.01, do potwierdzenia): 6 par, równe obciążenie, pary skrzyżowane z trackami i latami (OPEN_QUESTIONS pkt 5).
+- [x] EDA (`scripts/09_eda.py` -> `results/eda/`), pomiar czasu i pamięci (`results/runtime/`), `scripts/run_pipeline.py` + `Makefile`, README.
+- [ ] Runy LLM (eksperymentator): pilot ×3 muse-ember, deepseek, ablacja bez anonimizacji, eda_350. (Gemini usunięte z fazy 2; run pilota v1 z 15.11 zostaje w archiwum.)
+- [ ] Anotacja dev_70 do 16.12; potem walidacja na dev i zamrożenie ewaluatora przed testem.

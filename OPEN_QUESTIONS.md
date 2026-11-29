@@ -15,6 +15,7 @@ Kontekst: macierz statusów wymóg × rok w `config/policy_register/inventory_by
    - reguły specyficzne dla EMNLP w 2022–23 dotyczą tylko zgłoszeń bezpośrednich.
 4. **Pilot:** anotować według v1 (termin 18.11) i traktować rozbieżności jako materiał do v2, czy poczekać na v2?
 5. **Pary anotatorów pokrywają się z trackami** (para 1 → Main, para 2 → Findings). Kappa miesza wtedy efekt pary z efektem tracku. Zmienić przydział w próbkach dev i test?
+   *Stan 29.11:* w dev_70 i test_140 użyto wszystkich 6 par, skrzyżowanych z trackami i latami (`data/annotations/<split>/assignment_summary.json`). Do potwierdzenia przez zespół (oraz termin testu 13.01).
 
 ## Do Filipa Kucii (spotkanie)
 

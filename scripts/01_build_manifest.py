@@ -3,6 +3,8 @@
 Outputs: data/manifest/eligible_manifest.csv, data/manifest/counts_by_year_track.json
 """
 
+import _bootstrap  # noqa: F401  (puts src/ on sys.path)
+
 import argparse
 
 from emnlp_audit import paths

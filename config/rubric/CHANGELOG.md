@@ -4,6 +4,20 @@ Every change to the rubric creates a new file `rubric_v<version>.json`; earlier 
 so that archived runs in `runs/` stay reproducible. Per the proposal, revisions may be based only on
 pilot/development cases; later revisions require fresh testing or an exploratory designation.
 
+## 2.0.0_noexamples (2026-11-29, derived; field `rubric_version: "2.0.0_noexamples"`)
+
+- **Generated, never hand-edited**: `uv run python scripts/12_derive_rubric_variant.py` (rule in
+  `src/emnlp_audit/rubric_variants.py`; `--check` verifies the file equals the generator output, and
+  `scripts/05_run_llm.py --rubric-examples none` refuses a file that differs).
+- Source `rubric_v2.0.0.json` sha256 `ba0502264187b972d698a88c759c2c1898133fbdb73e17f0875bf0c14f1a7af3`;
+  derived file sha256 `2663a76cf43660ec95640d53d6ccb1cf029a013beb77a2aa357e2e540005e796`.
+- Removes all 44 positive/negative/boundary examples (every one cites a pilot_14 paper with label and
+  quote; 37 of the 84 pilot paper x item units) and two pilot-specific licence names copied from example
+  quotes into the I5 decision tree ("HCP Open Access Data Use Terms", "LLaMA Community License").
+  Definitions, applicability rules, decision trees, criteria and rule hints are otherwise unchanged; the
+  item ids (hence the JSON schema and the records) are identical. Purpose: no-leak ablation of the LLM
+  evaluator on pilot_14 (`docs/phase2/notes/results.md`).
+
 ## 2.0.0 (2026-11-16, field `rubric_version: "2.0.0"`)
 
 - Grounded all six rubric items (`I1`–`I6`) in the verified historical requirement inventory
