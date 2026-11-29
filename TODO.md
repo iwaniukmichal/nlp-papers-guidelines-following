@@ -1,56 +1,74 @@
-# TODO — do pełnego PoC
+# TODO
 
-Stan (15.11): źródła polityk zebrane (`data/policy_sources/`), inwentarz wymogów zrobiony przez LLM i poprawiony po self-audycie (`config/policy_register/inventory.csv`, 362 wiersze, wszystkie `pending`). Proces: [docs/methodology/rubric-development.md](docs/methodology/rubric-development.md). Decyzje do podjęcia: [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
+Stan na 29.11.2026. Faza 2 jest zrobiona i wypchnięta na branch `phase2/report`. Raport: [docs/phase2/phase2-report.pdf](docs/phase2/phase2-report.pdf). Decyzje i szczegóły techniczne: [docs/phase2/notes/](docs/phase2/notes/).
 
-Terminy: 18.11 nagranie na półmetek (SOTA + PoC) i termin pilotażowej anotacji; 2.12 raport z fazy 2 i zamrożenie rubricu.
+Terminy: **2.12** raport z fazy 2 · **16.12** anotacja dev_70 · **5.01** anotacja test_140 · **13.01** faza 3 (raport, prezentacja, wideo).
 
-## 1. Inwentarz wymogów (etap 2)
-- [x] Weryfikacja przez ludzi: w `inventory.csv` wpisać `verified_by` i `verification` (`verified` albo `disputed` + powód w `notes`). Minimum to wiersze przełomów:
-  - Limitations 2021–2022;
-  - etyka 2020;
-  - status checklisty ARR 2022–2024;
-  - AI 2023–2026;
-  - `COMPUTE_*` 2020–2024;
-  - `ARTIFACT_LICENSE`.
-- [x] (Opcjonalnie) niezależna kontrola innym modelem, np. Gemini: [prompt](docs/methodology/inventory-verification-prompt.md).
-- [x] Po każdej zmianie: `uv run python scripts/00_validate_inventory.py` (0 błędów).
+## Faza 2: przed wysłaniem (do 2.12)
 
-## 2. Wybór itemów (etap 3)
-- [x] `config/rubric/item_selection.md`: wszystkie 34 wymogi z oceną według 6 kryteriów i decyzją. Punkt wyjścia: I1–I6, I3 jako „ryzyka i etyka”, I4 jako „czas + sprzęt” oraz link do kodu jako wskaźnik automatyczny (zob. OPEN_QUESTIONS).
+- [ ] Otworzyć PR `phase2/report` → `main` (link: https://github.com/iwaniukmichal/nlp-papers-guidelines-following/pull/new/phase2/report) i zmergować. Od tego zależą kryteria 2.1, 2.6 i 2.8: osoba z zewnątrz musi odtworzyć wynik z GitHuba.
+- [ ] Po merge'u sprawdzić na czystym klonie z `main`: `uv sync && uv run pytest -q && make reproduce-pilot-rules`. Oczekiwany wynik: 75 testów i `MATCH`.
+- [ ] Commit od M. Guzika, np. jego część anotacji dev_70. Teraz nie ma żadnego commita, więc tabela wkładu słabo zgadza się z historią repo (kryterium 2.8).
+- [ ] Przejrzeć raport w zespole. Szczególnie sprawdzić tabelę wkładu (22/25/26/14 h), plan tygodniowy (Tabela `tab:plan`) i rebuttal (Appendix A).
+- [ ] Folder do oddania `iwaniuk_borycki_chodan_guzik/`. Skopiować z `docs/phase2/`:
+  - `phase2-report.tex` i `phase2-report.pdf`
+  - `rebuttal.tex` i `appendix_*.tex`
+  - `phase2-report.bib` i `phase2-extra.bib`
+  - `acl2015.sty` i `acl.bst`
+  - katalogi `figures/` i `tables/`
 
-## 3. Rubric v2 (etap 4)
-- [x] `config/rubric/rubric_v2.0.0.json` (v1 zostaje): definicja, reguła stosowalności, drzewo decyzyjne, dozwolone miejsca w pracy, statusy dowodu z `uncertain` i co najmniej 3 przykłady pozytywne oraz 3 negatywne z prac pilota.
-- [x] Wpis w `config/rubric/CHANGELOG.md`.
+  Nie kopiować `notes/`, `_sota_test.*`, `sota_prose.tex` ani `sota_table.tex` (w dwóch ostatnich zostały stare `\PHtodo`).
 
-## 4. Status item × rok (etap 5)
-- [x] `config/policy_register/requirements.csv` wyliczony z `inventory_by_year.csv`.
-- [x] `src/emnlp_audit/evaluators/compliance.py`: liczyć `policy_applies` z `requirements.csv` zamiast z `policy_mandate_years`, uwzględniając ścieżkę zgłoszenia w 2022–23.
+## Anotacja dev_70 (do 16.12)
 
-## 5. Pilot i ewaluatory
-- [x] Anotacja pilota (14 prac, rubric v1) do 18.11, potem `scripts/07_validate.py` (kappa).
-- [x] Rozstrzyganie rozbieżności między anotatorami: teraz etykieta referencyjna to po prostu anotator A (TODO w `analysis/validation.py`).
-- [x] Prompt LLM v2 (`config/prompts/`) i reguły baseline'u dla nowych itemów, potem nowe runy w `runs/`.
-- [x] Arkusze anotacji osobno dla każdego anotatora.
-- [x] Losowanie próbek dev (70) i test (140) z proporcjonalnym podziałem na tracki (`corpus/sampling.py`, TODO).
+- [ ] Każda osoba anotuje 35 prac. Arkusze są w `data/annotations/dev_70/by_annotator/`, pary P1–P6 opisuje `assignment_summary.json`. Wypełniać też kolumnę `minutes_spent`.
+- [ ] Anotacja musi być ślepa: nie oglądać żadnych wyników LLM ani reguł dla tych prac. Ewaluatora na dev uruchamiamy dopiero po zakończeniu anotacji.
+- [ ] Adjudykacja do 19.12, zawsze przez trzecią osobę spoza pary:
+  - P1, P3, P5 → Chodań
+  - P2, P6 → Borycki
+  - P4 → Guzik
 
-## 6. Znane problemy w kodzie
-- [x] Weryfikacja cytatów LLM sprawdza tylko początek cytatu (`evaluators/llm.py`).
-- [x] Obcinanie tekstu do 120 tys. znaków: logować i oznaczać `Uncertain`.
-- [x] Parser: proposal mówi Docling, a kod używa PyMuPDF. Ujednolicić kod albo proposal.
+  Iwaniuk nie adjudykuje, bo uruchamia ewaluator i widzi jego predykcje.
 
-## 7. Raport z fazy 2 (2.12)
-- [ ] Deklaracja LLM: zebranie źródeł, szkic inwentarza i self-audyt (Claude), refactor kodu i inżynieria fazy 2 (Claude), ewaluatory (pilot v1: Gemini 2.5 Flash przez Gemini API; faza 2: meta/muse-ember i deepseek/deepseek-v4.1-flash przez OpenRouter).
-- [ ] Tabela wkładu z godzinami.
-- [ ] Tabela 2 w proposalu: zaktualizować, jeśli zmienią się itemy.
+- [ ] Doprecyzowanie rubricu v2.1 przed startem: częściowe ujawnienie licencji w I5 i formularz sprawdzania, czy cytat uzasadnia etykietę (Chodań, W1).
 
-## 8. Inżynieria fazy 2 (29.11) — szczegóły: [docs/phase2/notes/engineering_report.md](docs/phase2/notes/engineering_report.md)
-- [x] Gemini API usunięte; klient OpenRouter (`evaluators/openrouter.py`), ustawienia w `config/llm.toml` (model, temperatura 0, seed, reasoning effort per model, routing ZDR / data_collection=deny, JSON schema), klucz w `.env` (`.env.example`).
-- [x] Anonimizacja wejścia LLM (tytuł, autorzy, afiliacje, id, stopka) domyślnie włączona; `--no-anonymize` do ablacji pamięci.
-- [x] Powtórzenia (`--repeats N`) + analiza stabilności (`scripts/10_stability.py`: flip rate, Fleiss kappa, głosowanie większościowe).
-- [x] Walidacja: bootstrap CI (warstwy rok×track), błędy per rok/okres, kierunek rozbieżności, kontrola cytatów, macierze pomyłek; nazwy metryk neutralne (`evaluator_vs_reference_*`).
-- [x] Diagnostyka parsowania + `parse_flag`; podejrzane parsowania -> `uncertain` (reguły i LLM).
-- [x] Próbki dev_70 (seed 43), test_140 (seed 44), eda_350 (seed 45) zamrożone, rozłączne; raport wycieków `results/leakage/`.
-- [x] Arkusze anotacji dev_70 (termin 16.12) i test_140 (termin roboczy 13.01, do potwierdzenia): 6 par, równe obciążenie, pary skrzyżowane z trackami i latami (OPEN_QUESTIONS pkt 5).
-- [x] EDA (`scripts/09_eda.py` -> `results/eda/`), pomiar czasu i pamięci (`results/runtime/`), `scripts/run_pipeline.py` + `Makefile`, README.
-- [ ] Runy LLM (eksperymentator): pilot ×3 muse-ember, deepseek, ablacja bez anonimizacji, eda_350. (Gemini usunięte z fazy 2; run pilota v1 z 15.11 zostaje w archiwum.)
-- [ ] Anotacja dev_70 do 16.12; potem walidacja na dev i zamrożenie ewaluatora przed testem.
+## Walidacja i zamrożenie ewaluatora (17–23.12)
+
+- [ ] Uruchomić zamrożony protokół na dev_70: muse-ember, wejście zanonimizowane, effort medium, rubric bez przykładów, 3 powtórzenia + głosowanie większościowe. Do tego DeepSeek jako kontrola odporności. Komendy (Makefile ma split `pilot_14` wpisany na sztywno, więc uruchamiać bezpośrednio albo dodać target `dev-llm`):
+      `uv run python scripts/05_run_llm.py --split dev_70 --model meta/muse-ember --repeats 3 --rubric-examples none`
+      `uv run python scripts/05_run_llm.py --split dev_70 --model deepseek/deepseek-v4.1-flash --rubric-examples none`
+- [ ] Policzyć na dev: macro-F1 per item z CI, błędy per okres, stabilność, audyt cytatów (`scripts/07_validate.py`, `10_stability.py`).
+- [ ] Item z macro-F1 < 0,80 na dev szacować tylko z etykiet ludzkich. Ta reguła jest zapisana w raporcie.
+- [ ] Zamrozić ewaluator do 23.12: tag w gicie, zapisane hashe promptu i rubricu.
+- [ ] Usunąć sprzeczność dotyczącą limitu znaków: rubric v2 podaje 120k, a obowiązuje `config/llm.toml` z 600k.
+
+## Próbka auto_1400 (seria automatyczna, W2–W4)
+
+- [ ] Pobrać i sparsować 1 050 nowych prac (Borycki, W2): `02_draw_sample.py --split auto_1400 --download-only`, potem `03_parse.py`.
+- [ ] Uruchomić zamrożony ewaluator na auto_1400 (Iwaniuk, W4), koszt ok. $3,7. Łączny limit na LLM to $5–10. Nie robimy runu na całym korpusie ani batchowania kilku prac w jednym requeście.
+
+## Test_140 (24.12–6.01)
+
+- [ ] Anotacja do 5.01, po 70 prac na osobę. Do 2.01 każdy robi połowę. Jeśli 2.01 jest opóźnienie, anotujemy losowe 15 z 20 prac na rok.
+- [ ] Adjudykacja do 6.01.
+- [ ] Ewaluacja zamrożonym ewaluatorem na teście 8.01. Wcześniej nie uruchamiać żadnego ewaluatora na test_140.
+
+## Faza 3 (do 13.01)
+
+- [ ] RQ1: odsetek zgodności per item × rok z ważonych etykiet testowych, z 95% CI.
+- [ ] RQ2: różnice przed i po dla 4 przejść polityk (I1/I2 2021→2022, I3/I5 2023→2024) z korektą Holma.
+- [ ] RQ3: porównanie lat 2020–22 z 2023–26, tylko opisowo.
+- [ ] Analiza błędów: co najmniej 20 błędnie sklasyfikowanych przykładów pogrupowanych w typy (kryterium 3.7). Właściciele: Guzik i Borycki.
+- [ ] Uncertainty: co najmniej 3 runy ze spreadem (kryterium 3.6). Są już 3 powtórzenia, ale pamiętać, że runy z cache'u promptu nie są w pełni niezależne.
+- [ ] Rebuttal do pytań z Q&A #13 i do recenzji fazy 2 (kryterium 3.4).
+- [ ] Notatnik demonstracyjny, który działa w mniej niż 10 minut (P3), quiz (P2) i slajdy (P1).
+- [ ] Aktualizacja literatury o prace opublikowane w trakcie projektu (kryterium 3.9).
+- [ ] Data statement zaktualizowany do tego, czego faktycznie użyliśmy (3.11). Uzasadnienie wyboru metryki (3.12).
+
+## Znane ograniczenia i ryzyka
+
+- Pilot_14 to nieślepy zbiór rozwojowy, więc jego wyniki nie są miarą trafności ewaluatora. Czysta walidacja będzie dopiero na dev_70 i test_140.
+- Muse-ember ma jeden kwalifikujący się endpoint (Google Vertex, ZDR). Jeśli będzie niedostępny przez 48 h, główny staje się DeepSeek.
+- Arkusze pokazują rok publikacji, czego nie da się uniknąć. Losowa kolejność usuwa tylko dryf związany z kolejnością prac.
+
+Archiwum: TODO do PoC (etapy 1–8, wszystkie zrobione) jest w historii gita (commit `73d5499`) oraz w [docs/phase2/notes/engineering_report.md](docs/phase2/notes/engineering_report.md).
