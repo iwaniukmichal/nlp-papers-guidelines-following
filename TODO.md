@@ -4,21 +4,6 @@ Stan na 29.11.2026. Faza 2 jest zrobiona i wypchnięta na branch `phase2/report`
 
 Terminy: **2.12** raport z fazy 2 · **16.12** anotacja dev_70 · **5.01** anotacja test_140 · **13.01** faza 3 (raport, prezentacja, wideo).
 
-## Faza 2: przed wysłaniem (do 2.12)
-
-- [ ] Otworzyć PR `phase2/report` → `main` (link: https://github.com/iwaniukmichal/nlp-papers-guidelines-following/pull/new/phase2/report) i zmergować. Od tego zależą kryteria 2.1, 2.6 i 2.8: osoba z zewnątrz musi odtworzyć wynik z GitHuba.
-- [ ] Po merge'u sprawdzić na czystym klonie z `main`: `uv sync && uv run pytest -q && make reproduce-pilot-rules`. Oczekiwany wynik: 75 testów i `MATCH`.
-- [ ] Commit od M. Guzika, np. jego część anotacji dev_70. Teraz nie ma żadnego commita, więc tabela wkładu słabo zgadza się z historią repo (kryterium 2.8).
-- [ ] Przejrzeć raport w zespole. Szczególnie sprawdzić tabelę wkładu (22/25/26/14 h), plan tygodniowy (Tabela `tab:plan`) i rebuttal (Appendix A).
-- [ ] Folder do oddania `iwaniuk_borycki_chodan_guzik/`. Skopiować z `docs/phase2/`:
-  - `phase2-report.tex` i `phase2-report.pdf`
-  - `rebuttal.tex` i `appendix_*.tex`
-  - `phase2-report.bib` i `phase2-extra.bib`
-  - `acl2015.sty` i `acl.bst`
-  - katalogi `figures/` i `tables/`
-
-  Nie kopiować `notes/`, `_sota_test.*`, `sota_prose.tex` ani `sota_table.tex` (w dwóch ostatnich zostały stare `\PHtodo`).
-
 ## Anotacja dev_70 (do 16.12)
 
 - [ ] Każda osoba anotuje 35 prac. Arkusze są w `data/annotations/dev_70/by_annotator/`, pary P1–P6 opisuje `assignment_summary.json`. Wypełniać też kolumnę `minutes_spent`.
@@ -63,11 +48,11 @@ Terminy: **2.12** raport z fazy 2 · **16.12** anotacja dev_70 · **5.01** anota
 - [ ] Rebuttal do pytań z Q&A #13 i do recenzji fazy 2 (kryterium 3.4).
 - [ ] Notatnik demonstracyjny, który działa w mniej niż 10 minut (P3), quiz (P2) i slajdy (P1).
 - [ ] Aktualizacja literatury o prace opublikowane w trakcie projektu (kryterium 3.9).
-- [ ] Data statement zaktualizowany do tego, czego faktycznie użyliśmy (3.11). Uzasadnienie wyboru metryki (3.12).
+- [ ] Data statement zaktualizowany do tego, czego faktycznie użyliśmy (3.11). Uzasadnienie wyboru metryki (3.12). W raporcie końcowym opisać `pilot_14` wprost jako _LLM-seeded, human-verified calibration set_ (bez raportowania ludzkiego Cohen's κ z pilota; niezależne κ raportować wyłącznie z `dev_70` i `test_140`).
 
 ## Znane ograniczenia i ryzyka
 
-- Pilot_14 to nieślepy zbiór rozwojowy, więc jego wyniki nie są miarą trafności ewaluatora. Czysta walidacja będzie dopiero na dev_70 i test_140.
+- Pilot_14 to nieślepy zbiór kalibracyjny wstępnie wypełniony wyjściem `gemini-2.5-flash` i ręcznie zweryfikowany (szczegóły w `data/annotations/pilot_14/README.md`), więc jego wyniki nie są miarą ani niezależnego IAA, ani trafności ewaluatora. Czysta, ślepa podwójna anotacja i walidacja będzie dopiero na `dev_70` i `test_140`.
 - Muse-ember ma jeden kwalifikujący się endpoint (Google Vertex, ZDR). Jeśli będzie niedostępny przez 48 h, główny staje się DeepSeek.
 - Arkusze pokazują rok publikacji, czego nie da się uniknąć. Losowa kolejność usuwa tylko dryf związany z kolejnością prac.
 

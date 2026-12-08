@@ -138,9 +138,9 @@ Splits (all frozen, disjoint; seeds and manifest SHA-256 recorded in each sample
 
 | Split | Design | Seed | Use |
 |---|---|---|---|
-| `pilot_14` | 1 Main + 1 Findings per year | 42 | rubric development, double-annotated + adjudicated; **in-sample for the LLM**: rubric v2 (which the prompt contains) cites 12 pilot papers as labelled examples (37 of 84 paper-items), so LLM scores on pilot_14 are optimistic (`prompt_example_overlap` in the validation report) |
-| `dev_70` | 10/year, proportional by track | 43 | evaluator development; annotation sheets due 2026-12-16 |
-| `test_140` | 20/year, proportional by track | 44 | held out: no evaluator runs until the evaluator is frozen |
+| `pilot_14` | 1 Main + 1 Findings per year | 42 | rubric calibration only, **LLM-seeded (`gemini-2.5-flash` v1) + human-verified/adjudicated** (see `data/annotations/pilot_14/README.md`); not an independent blind IAA set and **in-sample for the LLM**: rubric v2 cites 12 pilot papers as labelled examples (37 of 84 paper-items), so pilot scores are optimistic (`prompt_example_overlap` in the validation report) |
+| `dev_70` | 10/year, proportional by track | 43 | first blind, independent double-annotated evaluator development set; annotation sheets due 2026-12-16 |
+| `test_140` | 20/year, proportional by track | 44 | held out, blind, independent double-annotated test set: no evaluator runs until the evaluator is frozen |
 | `eda_350` | 50/year, proportional by track | 45 | EDA and automatic yearly series (no human labels) |
 | `auto_1400` | 200/year, proportional by track; **superset of eda_350** (350 + 1,050 new papers) | 46 (eda part: 45) | planned automatic yearly series in place of a full-corpus LLM run; drawn and frozen 2026-11-29, PDFs not downloaded, nothing run yet; inclusion probability n_h/N_h per year×track stratum (`metadata.allocation`) |
 
