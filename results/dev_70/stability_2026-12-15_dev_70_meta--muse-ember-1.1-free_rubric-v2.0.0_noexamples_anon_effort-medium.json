@@ -1,0 +1,139 @@
+{
+  "runs": [
+    "2026-12-15_dev_70_meta--muse-ember-1.1-free_rubric-v2.0.0_noexamples_anon_effort-medium_rep1",
+    "2026-12-15_dev_70_meta--muse-ember-1.1-free_rubric-v2.0.0_noexamples_anon_effort-medium_rep2",
+    "2026-12-15_dev_70_meta--muse-ember-1.1-free_rubric-v2.0.0_noexamples_anon_effort-medium_rep3"
+  ],
+  "n_repeats": 3,
+  "field": "evidence_status",
+  "overall": {
+    "n_units": 420,
+    "n_any_disagreement": 25,
+    "flip_rate": 0.0595,
+    "mean_pairwise_disagreement": 0.0397,
+    "fleiss_kappa": 0.9425,
+    "mean_pairwise_cohens_kappa": 0.9425,
+    "n_majority_ties": 0
+  },
+  "per_item": {
+    "I1_limitations_section": {
+      "n_units": 70,
+      "n_any_disagreement": 3,
+      "flip_rate": 0.0429,
+      "mean_pairwise_disagreement": 0.0286,
+      "fleiss_kappa": 0.9386,
+      "mean_pairwise_cohens_kappa": 0.9388,
+      "n_majority_ties": 0
+    },
+    "I2_specific_limitation": {
+      "n_units": 70,
+      "n_any_disagreement": 6,
+      "flip_rate": 0.0857,
+      "mean_pairwise_disagreement": 0.0571,
+      "fleiss_kappa": 0.7053,
+      "mean_pairwise_cohens_kappa": 0.7052,
+      "n_majority_ties": 0
+    },
+    "I3_ethical_risks": {
+      "n_units": 70,
+      "n_any_disagreement": 8,
+      "flip_rate": 0.1143,
+      "mean_pairwise_disagreement": 0.0762,
+      "fleiss_kappa": 0.8912,
+      "mean_pairwise_cohens_kappa": 0.8912,
+      "n_majority_ties": 0
+    },
+    "I4_computational_budget": {
+      "n_units": 70,
+      "n_any_disagreement": 7,
+      "flip_rate": 0.1,
+      "mean_pairwise_disagreement": 0.0667,
+      "fleiss_kappa": 0.9025,
+      "mean_pairwise_cohens_kappa": 0.9027,
+      "n_majority_ties": 0
+    },
+    "I5_asset_licensing": {
+      "n_units": 70,
+      "n_any_disagreement": 0,
+      "flip_rate": 0.0,
+      "mean_pairwise_disagreement": 0.0,
+      "fleiss_kappa": 1.0,
+      "mean_pairwise_cohens_kappa": 1.0,
+      "n_majority_ties": 0
+    },
+    "I6_ai_assistance": {
+      "n_units": 70,
+      "n_any_disagreement": 1,
+      "flip_rate": 0.0143,
+      "mean_pairwise_disagreement": 0.0095,
+      "fleiss_kappa": 0.9539,
+      "mean_pairwise_cohens_kappa": 0.9539,
+      "n_majority_ties": 0
+    }
+  },
+  "per_year": {
+    "2020": {
+      "n_units": 60,
+      "n_any_disagreement": 2,
+      "flip_rate": 0.0333,
+      "mean_pairwise_disagreement": 0.0222,
+      "fleiss_kappa": 0.9683,
+      "mean_pairwise_cohens_kappa": 0.9683,
+      "n_majority_ties": 0
+    },
+    "2021": {
+      "n_units": 60,
+      "n_any_disagreement": 3,
+      "flip_rate": 0.05,
+      "mean_pairwise_disagreement": 0.0333,
+      "fleiss_kappa": 0.9511,
+      "mean_pairwise_cohens_kappa": 0.9511,
+      "n_majority_ties": 0
+    },
+    "2022": {
+      "n_units": 60,
+      "n_any_disagreement": 5,
+      "flip_rate": 0.0833,
+      "mean_pairwise_disagreement": 0.0556,
+      "fleiss_kappa": 0.9185,
+      "mean_pairwise_cohens_kappa": 0.9185,
+      "n_majority_ties": 0
+    },
+    "2023": {
+      "n_units": 60,
+      "n_any_disagreement": 4,
+      "flip_rate": 0.0667,
+      "mean_pairwise_disagreement": 0.0444,
+      "fleiss_kappa": 0.9346,
+      "mean_pairwise_cohens_kappa": 0.9347,
+      "n_majority_ties": 0
+    },
+    "2024": {
+      "n_units": 60,
+      "n_any_disagreement": 5,
+      "flip_rate": 0.0833,
+      "mean_pairwise_disagreement": 0.0556,
+      "fleiss_kappa": 0.9124,
+      "mean_pairwise_cohens_kappa": 0.9127,
+      "n_majority_ties": 0
+    },
+    "2025": {
+      "n_units": 60,
+      "n_any_disagreement": 3,
+      "flip_rate": 0.05,
+      "mean_pairwise_disagreement": 0.0333,
+      "fleiss_kappa": 0.9471,
+      "mean_pairwise_cohens_kappa": 0.9473,
+      "n_majority_ties": 0
+    },
+    "2026": {
+      "n_units": 60,
+      "n_any_disagreement": 3,
+      "flip_rate": 0.05,
+      "mean_pairwise_disagreement": 0.0333,
+      "fleiss_kappa": 0.9388,
+      "mean_pairwise_cohens_kappa": 0.9386,
+      "n_majority_ties": 0
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "run_id": "2026-12-15_dev_70_meta--muse-ember-1.1-free_rubric-v2.0.0_noexamples_anon_effort-medium_rep2",
+  "created": "2026-12-15T17:00:54",
+  "status": "complete",
+  "evaluator": "meta/muse-ember-1.1:free",
+  "evaluator_class": "prompted LLM (zero-shot rubric prompt; no fine-tuning, no training stage)",
+  "provider": "openrouter",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "model": "meta/muse-ember-1.1:free",
+  "model_checkpoint": "muse-ember-1.1-20261208 (released 2026-12-08)",
+  "models_returned_by_provider": [
+    "meta/muse-ember-1.1:free"
+  ],
+  "upstream_providers": [
+    "Google"
+  ],
+  "llm_config_file": "config/llm.toml",
+  "llm_config_sha256": "82d405ebbfcdf44b599e6bab1e2d352a5eb774db95cccdd6b4bd4c6bfb8228c7",
+  "prompt_file": "config/prompts/llm_eval_v2.txt",
+  "prompt_sha256": "35c449439cbabfa29cc0280c936f9b399b15df36f646c1f0d0040b1b59235f90",
+  "response_format": "json_schema",
+  "response_json_schema_sha256": "e533c8fc8257a6b8a25f7721ce0cae62cab3a3ff7c815c0d45afffa73f0fbb7b",
+  "rubric_version": "2.0.0_noexamples",
+  "rubric_file": "config/rubric/rubric_v2.0.0_noexamples.json",
+  "rubric_sha256": "5a898276a29228791e2bb28b0dd209f83065a81c8575b7161dd0e3f9e79b639a",
+  "rubric_examples": "none",
+  "derived_from": {
+    "rubric_version": "2.0.0",
+    "source_file": "config/rubric/rubric_v2.0.0.json",
+    "source_sha256": "820d28c6d63b88e58ee73aaa3a03381a959725ed7df87ca6056562321b6f107f",
+    "generator": "scripts/12_derive_rubric_variant.py (src/emnlp_audit/rubric_variants.py)",
+    "variant": "noexamples",
+    "removed_fields": [
+      "positive_examples",
+      "negative_examples",
+      "boundary_examples"
+    ],
+    "n_examples_removed_per_item": {
+      "I1_limitations_section": {
+        "positive_examples": 3,
+        "negative_examples": 3,
+        "boundary_examples": 1
+      },
+      "I2_specific_limitation": {
+        "positive_examples": 3,
+        "negative_examples": 3,
+        "boundary_examples": 1
+      },
+      "I3_ethical_risks": {
+        "positive_examples": 3,
+        "negative_examples": 3,
+        "boundary_examples": 1
+      },
+      "I4_computational_budget": {
+        "positive_examples": 3,
+        "negative_examples": 4,
+        "boundary_examples": 1
+      },
+      "I5_asset_licensing": {
+        "positive_examples": 4,
+        "negative_examples": 3,
+        "boundary_examples": 1
+      },
+      "I6_ai_assistance": {
+        "positive_examples": 3,
+        "negative_examples": 3,
+        "boundary_examples": 1
+      }
+    },
+    "scrub_substitutions": [
+      {
+        "item_id": "I5_asset_licensing",
+        "field": "decision_tree",
+        "removed": "'HCP Open Access Data Use Terms', ",
+        "replacement": ""
+      },
+      {
+        "item_id": "I5_asset_licensing",
+        "field": "decision_tree",
+        "removed": ", 'LLaMA Community License'",
+        "replacement": ""
+      }
+    ]
+  },
+  "parser": "PyMuPDF-2.1 (MuPDF-1.28.6)",
+  "temperature": 0.0,
+  "top_p": null,
+  "seed": 42,
+  "max_output_tokens": 16000,
+  "reasoning_effort": "medium",
+  "reasoning_exclude": true,
+  "provider_routing": {
+    "require_parameters": true,
+    "data_collection": "deny",
+    "zdr": true
+  },
+  "max_paper_chars": 600000,
+  "anonymize": true,
+  "repeat_index": 2,
+  "concurrency": 1,
+  "split": "dev_70",
+  "sample_file": "data/samples/dev_70.json",
+  "sample_sha256": "3b4b6f9da4ae7385bbabe6b442d3836f95300dd3f66963e01c284380dcd2ffbd",
+  "sample_seed": 43,
+  "n_papers": 70,
+  "git_commit": "dbb5cbd439056493e646f13f620504910fd9bfb0",
+  "git_dirty": true,
+  "completed": "2026-12-15T17:26:58",
+  "system_fingerprints": [],
+  "n_calls": 70,
+  "n_skipped_no_text": 0,
+  "n_calls_retried": 21,
+  "n_invalid_json_after_retries": 0,
+  "n_items_missing_in_response": 0,
+  "n_items_quote_verification_failed": 4,
+  "n_prompts_over_long_threshold": 0,
+  "total_prompt_tokens": 1536646,
+  "total_completion_tokens": 147708,
+  "total_reasoning_tokens": 101151,
+  "total_cost_usd": 0,
+  "total_cost_usd_all_attempts": 0
+}

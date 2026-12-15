@@ -19,12 +19,12 @@ Terminy: **2.12** raport z fazy 2 · **16.12** anotacja dev_70 · **5.01** anota
 
 ## Walidacja i zamrożenie ewaluatora (17–23.12)
 
-- [ ] Uruchomić zamrożony protokół na dev_70: muse-ember-1.1:free, wejście zanonimizowane, effort medium, rubric bez przykładów, 3 powtórzenia + głosowanie większościowe. Do tego DeepSeek (`deepseek-v4.1-flash-1214`) jako kontrola odporności. Komendy (Makefile ma split `pilot_14` wpisany na sztywno, więc uruchamiać bezpośrednio albo dodać target `dev-llm`):
+- [x] Uruchomić zamrożony protokół na dev_70: muse-ember-1.1:free, wejście zanonimizowane, effort medium, rubric bez przykładów, 3 powtórzenia + głosowanie większościowe. Do tego DeepSeek (`deepseek-v4.1-flash-1214`) jako kontrola odporności. Komendy (Makefile ma split `pilot_14` wpisany na sztywno, więc uruchamiać bezpośrednio albo dodać target `dev-llm`):
       `uv run python scripts/05_run_llm.py --split dev_70 --model meta/muse-ember-1.1:free --repeats 3 --rubric-examples none`
       `uv run python scripts/05_run_llm.py --split dev_70 --model deepseek/deepseek-v4.1-flash-1214 --rubric-examples none`
-- [ ] Policzyć na dev: macro-F1 per item z CI, błędy per okres, stabilność, audyt cytatów (`scripts/07_validate.py`, `10_stability.py`).
-- [ ] Item z macro-F1 < 0,80 na dev szacować tylko z etykiet ludzkich. Ta reguła jest zapisana w raporcie.
-- [ ] Zamrozić ewaluator do 23.12: tag w gicie, zapisane hashe promptu i rubricu.
+- [x] Policzyć na dev: macro-F1 per item z CI, błędy per okres, stabilność, audyt cytatów (`scripts/07_validate.py`, `10_stability.py`).
+- [x] Item z macro-F1 < 0,80 na dev szacować tylko z etykiet ludzkich. Ta reguła jest zapisana w raporcie. (`I2_specific_limitation` = 0.7448; w `all_labels` także I1/I4/I6 przez rzadkie `uncertain`).
+- [x] Zamrozić ewaluator do 23.12: tag w gicie (`evaluator-v2.0.0-frozen`), zapisane hashe SHA-256: `config/llm.toml` (`82d405eb`), `config/prompts/llm_eval_v2.txt` (`35c44943`), `config/rubric/rubric_v2.0.0.json` (`820d28c6`), `config/rubric/rubric_v2.0.0_noexamples.json` (`5a898276`).
 - [x] Usunąć sprzeczność dotyczącą limitu znaków: rubric v2 podaje 120k, a obowiązuje `config/llm.toml` z 600k.
 
 ## Próbka auto_1400 (seria automatyczna, W2–W4)

@@ -1,0 +1,1974 @@
+{
+  "run": "2026-12-15_dev_70_meta--muse-ember-1.1-free_rubric-v2.0.0_noexamples_anon_effort-medium_rep1",
+  "split": "dev_70",
+  "primary_metric": "overall.mean_item_macro_f1_all_labels",
+  "secondary_metric": "overall.mean_item_macro_f1 (classes with reference support only; Phase 1)",
+  "reference": "consensus of the two annotators, else adjudicated_status",
+  "n_units_compared": 420,
+  "n_papers": 70,
+  "n_unresolved_disagreements": {},
+  "per_item": {
+    "I1_limitations_section": {
+      "n_double_annotated": 70,
+      "n_reference_resolved": 70,
+      "n_disagreements_pending_adjudication": 0,
+      "human_raw_agreement": 0.9429,
+      "human_cohens_kappa": 0.8773,
+      "evaluator_vs_reference_macro_f1": 0.8734,
+      "evaluator_vs_reference_macro_f1_all_labels": 0.655,
+      "evaluator_vs_reference_raw_agreement": 0.9429,
+      "evaluator_vs_reference_cohens_kappa": 0.8773,
+      "evaluator_per_class": {
+        "adequately_reported": {
+          "precision": 1.0,
+          "recall": 0.9796,
+          "f1": 0.9897,
+          "support": 49
+        },
+        "explicitly_reported_inadequate": {
+          "precision": 0.8235,
+          "recall": 1.0,
+          "f1": 0.9032,
+          "support": 14
+        },
+        "not_reported": {
+          "precision": 1.0,
+          "recall": 0.5714,
+          "f1": 0.7273,
+          "support": 7
+        },
+        "uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "confusion_matrix_reference_x_evaluator": {
+        "not_applicable": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "not_reported": {
+          "not_applicable": 0,
+          "not_reported": 4,
+          "explicitly_reported_inadequate": 3,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "explicitly_reported_inadequate": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 14,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "adequately_reported": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 48,
+          "uncertain": 1
+        },
+        "uncertain": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        }
+      },
+      "reference_label_counts": {
+        "explicitly_reported_inadequate": 14,
+        "adequately_reported": 49,
+        "not_reported": 7
+      },
+      "evaluator_label_counts": {
+        "explicitly_reported_inadequate": 17,
+        "adequately_reported": 48,
+        "not_reported": 4,
+        "uncertain": 1
+      }
+    },
+    "I2_specific_limitation": {
+      "n_double_annotated": 70,
+      "n_reference_resolved": 70,
+      "n_disagreements_pending_adjudication": 0,
+      "human_raw_agreement": 0.8857,
+      "human_cohens_kappa": 0.6164,
+      "evaluator_vs_reference_macro_f1": 0.7074,
+      "evaluator_vs_reference_macro_f1_all_labels": 0.5306,
+      "evaluator_vs_reference_raw_agreement": 0.9,
+      "evaluator_vs_reference_cohens_kappa": 0.5728,
+      "evaluator_per_class": {
+        "adequately_reported": {
+          "precision": 0.9355,
+          "recall": 0.9667,
+          "f1": 0.9508,
+          "support": 60
+        },
+        "explicitly_reported_inadequate": {
+          "precision": 0.5,
+          "recall": 0.6667,
+          "f1": 0.5714,
+          "support": 3
+        },
+        "not_reported": {
+          "precision": 1.0,
+          "recall": 0.4286,
+          "f1": 0.6,
+          "support": 7
+        },
+        "uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "confusion_matrix_reference_x_evaluator": {
+        "not_applicable": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "not_reported": {
+          "not_applicable": 0,
+          "not_reported": 3,
+          "explicitly_reported_inadequate": 1,
+          "adequately_reported": 3,
+          "uncertain": 0
+        },
+        "explicitly_reported_inadequate": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 2,
+          "adequately_reported": 1,
+          "uncertain": 0
+        },
+        "adequately_reported": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 1,
+          "adequately_reported": 58,
+          "uncertain": 1
+        },
+        "uncertain": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        }
+      },
+      "reference_label_counts": {
+        "adequately_reported": 60,
+        "explicitly_reported_inadequate": 3,
+        "not_reported": 7
+      },
+      "evaluator_label_counts": {
+        "adequately_reported": 62,
+        "explicitly_reported_inadequate": 4,
+        "not_reported": 3,
+        "uncertain": 1
+      }
+    },
+    "I3_ethical_risks": {
+      "n_double_annotated": 70,
+      "n_reference_resolved": 70,
+      "n_disagreements_pending_adjudication": 0,
+      "human_raw_agreement": 0.9286,
+      "human_cohens_kappa": 0.9008,
+      "evaluator_vs_reference_macro_f1": 0.8414,
+      "evaluator_vs_reference_macro_f1_all_labels": 0.8414,
+      "evaluator_vs_reference_raw_agreement": 0.8571,
+      "evaluator_vs_reference_cohens_kappa": 0.7978,
+      "evaluator_per_class": {
+        "adequately_reported": {
+          "precision": 0.8214,
+          "recall": 0.92,
+          "f1": 0.8679,
+          "support": 25
+        },
+        "explicitly_reported_inadequate": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889,
+          "support": 10
+        },
+        "not_applicable": {
+          "precision": 0.875,
+          "recall": 0.9545,
+          "f1": 0.913,
+          "support": 22
+        },
+        "not_reported": {
+          "precision": 0.8,
+          "recall": 0.6154,
+          "f1": 0.6957,
+          "support": 13
+        }
+      },
+      "confusion_matrix_reference_x_evaluator": {
+        "not_applicable": {
+          "not_applicable": 21,
+          "not_reported": 1,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "not_reported": {
+          "not_applicable": 2,
+          "not_reported": 8,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 3,
+          "uncertain": 0
+        },
+        "explicitly_reported_inadequate": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 8,
+          "adequately_reported": 2,
+          "uncertain": 0
+        },
+        "adequately_reported": {
+          "not_applicable": 1,
+          "not_reported": 1,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 23,
+          "uncertain": 0
+        },
+        "uncertain": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        }
+      },
+      "reference_label_counts": {
+        "not_reported": 13,
+        "adequately_reported": 25,
+        "not_applicable": 22,
+        "explicitly_reported_inadequate": 10
+      },
+      "evaluator_label_counts": {
+        "not_reported": 10,
+        "adequately_reported": 28,
+        "not_applicable": 24,
+        "explicitly_reported_inadequate": 8
+      }
+    },
+    "I4_computational_budget": {
+      "n_double_annotated": 70,
+      "n_reference_resolved": 70,
+      "n_disagreements_pending_adjudication": 0,
+      "human_raw_agreement": 0.8857,
+      "human_cohens_kappa": 0.8241,
+      "evaluator_vs_reference_macro_f1": 0.9099,
+      "evaluator_vs_reference_macro_f1_all_labels": 0.6824,
+      "evaluator_vs_reference_raw_agreement": 0.9,
+      "evaluator_vs_reference_cohens_kappa": 0.8518,
+      "evaluator_per_class": {
+        "adequately_reported": {
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "support": 27
+        },
+        "explicitly_reported_inadequate": {
+          "precision": 0.7727,
+          "recall": 1.0,
+          "f1": 0.8718,
+          "support": 17
+        },
+        "not_reported": {
+          "precision": 1.0,
+          "recall": 0.8462,
+          "f1": 0.9167,
+          "support": 26
+        },
+        "uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "confusion_matrix_reference_x_evaluator": {
+        "not_applicable": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "not_reported": {
+          "not_applicable": 0,
+          "not_reported": 22,
+          "explicitly_reported_inadequate": 4,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "explicitly_reported_inadequate": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 17,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "adequately_reported": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 1,
+          "adequately_reported": 24,
+          "uncertain": 2
+        },
+        "uncertain": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        }
+      },
+      "reference_label_counts": {
+        "not_reported": 26,
+        "explicitly_reported_inadequate": 17,
+        "adequately_reported": 27
+      },
+      "evaluator_label_counts": {
+        "not_reported": 22,
+        "explicitly_reported_inadequate": 22,
+        "adequately_reported": 24,
+        "uncertain": 2
+      }
+    },
+    "I5_asset_licensing": {
+      "n_double_annotated": 70,
+      "n_reference_resolved": 70,
+      "n_disagreements_pending_adjudication": 0,
+      "human_raw_agreement": 0.8286,
+      "human_cohens_kappa": 0.6173,
+      "evaluator_vs_reference_macro_f1": 0.8091,
+      "evaluator_vs_reference_macro_f1_all_labels": 0.8091,
+      "evaluator_vs_reference_raw_agreement": 0.8857,
+      "evaluator_vs_reference_cohens_kappa": 0.6854,
+      "evaluator_per_class": {
+        "adequately_reported": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 7
+        },
+        "explicitly_reported_inadequate": {
+          "precision": 0.8793,
+          "recall": 0.9808,
+          "f1": 0.9273,
+          "support": 52
+        },
+        "not_reported": {
+          "precision": 0.8,
+          "recall": 0.3636,
+          "f1": 0.5,
+          "support": 11
+        }
+      },
+      "confusion_matrix_reference_x_evaluator": {
+        "not_applicable": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "not_reported": {
+          "not_applicable": 0,
+          "not_reported": 4,
+          "explicitly_reported_inadequate": 7,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "explicitly_reported_inadequate": {
+          "not_applicable": 0,
+          "not_reported": 1,
+          "explicitly_reported_inadequate": 51,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "adequately_reported": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 7,
+          "uncertain": 0
+        },
+        "uncertain": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        }
+      },
+      "reference_label_counts": {
+        "explicitly_reported_inadequate": 52,
+        "not_reported": 11,
+        "adequately_reported": 7
+      },
+      "evaluator_label_counts": {
+        "explicitly_reported_inadequate": 58,
+        "not_reported": 5,
+        "adequately_reported": 7
+      }
+    },
+    "I6_ai_assistance": {
+      "n_double_annotated": 70,
+      "n_reference_resolved": 70,
+      "n_disagreements_pending_adjudication": 0,
+      "human_raw_agreement": 0.9857,
+      "human_cohens_kappa": 0.9014,
+      "evaluator_vs_reference_macro_f1": 0.9087,
+      "evaluator_vs_reference_macro_f1_all_labels": 0.6058,
+      "evaluator_vs_reference_raw_agreement": 0.9571,
+      "evaluator_vs_reference_cohens_kappa": 0.7656,
+      "evaluator_per_class": {
+        "adequately_reported": {
+          "precision": 0.8333,
+          "recall": 0.8333,
+          "f1": 0.8333,
+          "support": 6
+        },
+        "not_reported": {
+          "precision": 1.0,
+          "recall": 0.9688,
+          "f1": 0.9841,
+          "support": 64
+        },
+        "uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "confusion_matrix_reference_x_evaluator": {
+        "not_applicable": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "not_reported": {
+          "not_applicable": 0,
+          "not_reported": 62,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 1,
+          "uncertain": 1
+        },
+        "explicitly_reported_inadequate": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        },
+        "adequately_reported": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 5,
+          "uncertain": 1
+        },
+        "uncertain": {
+          "not_applicable": 0,
+          "not_reported": 0,
+          "explicitly_reported_inadequate": 0,
+          "adequately_reported": 0,
+          "uncertain": 0
+        }
+      },
+      "reference_label_counts": {
+        "not_reported": 64,
+        "adequately_reported": 6
+      },
+      "evaluator_label_counts": {
+        "not_reported": 62,
+        "adequately_reported": 6,
+        "uncertain": 2
+      }
+    }
+  },
+  "bootstrap": {
+    "method": "unstratified paper-level (cluster) bootstrap, percentile 95% CI (primary)",
+    "stratified": false,
+    "n_boot": 2000,
+    "seed": 42,
+    "strata": {
+      "all": 70
+    },
+    "point_estimates": {
+      "I1_limitations_section.macro_f1": 0.8734,
+      "I1_limitations_section.macro_f1_all_labels": 0.655,
+      "I1_limitations_section.raw_agreement": 0.9429,
+      "I2_specific_limitation.macro_f1": 0.7074,
+      "I2_specific_limitation.macro_f1_all_labels": 0.5306,
+      "I2_specific_limitation.raw_agreement": 0.9,
+      "I3_ethical_risks.macro_f1": 0.8414,
+      "I3_ethical_risks.macro_f1_all_labels": 0.8414,
+      "I3_ethical_risks.raw_agreement": 0.8571,
+      "I4_computational_budget.macro_f1": 0.9099,
+      "I4_computational_budget.macro_f1_all_labels": 0.6824,
+      "I4_computational_budget.raw_agreement": 0.9,
+      "I5_asset_licensing.macro_f1": 0.8091,
+      "I5_asset_licensing.macro_f1_all_labels": 0.8091,
+      "I5_asset_licensing.raw_agreement": 0.8857,
+      "I6_ai_assistance.macro_f1": 0.9087,
+      "I6_ai_assistance.macro_f1_all_labels": 0.6058,
+      "I6_ai_assistance.raw_agreement": 0.9571,
+      "overall.mean_item_macro_f1": 0.8417,
+      "overall.mean_item_macro_f1_all_labels": 0.6874,
+      "overall.pooled_raw_agreement": 0.9071,
+      "overall.pooled_cohens_kappa": 0.8651
+    },
+    "cis": {
+      "I1_limitations_section.macro_f1": {
+        "ci95_low": 0.703,
+        "ci95_high": 0.9967,
+        "boot_mean": 0.8662,
+        "n_valid_replicates": 2000
+      },
+      "I1_limitations_section.macro_f1_all_labels": {
+        "ci95_low": 0.5394,
+        "ci95_high": 0.9616,
+        "boot_mean": 0.7307,
+        "n_valid_replicates": 2000
+      },
+      "I1_limitations_section.raw_agreement": {
+        "ci95_low": 0.8857,
+        "ci95_high": 0.9857,
+        "boot_mean": 0.9431,
+        "n_valid_replicates": 2000
+      },
+      "I2_specific_limitation.macro_f1": {
+        "ci95_low": 0.4574,
+        "ci95_high": 0.9035,
+        "boot_mean": 0.6966,
+        "n_valid_replicates": 2000
+      },
+      "I2_specific_limitation.macro_f1_all_labels": {
+        "ci95_low": 0.3513,
+        "ci95_high": 0.8609,
+        "boot_mean": 0.5795,
+        "n_valid_replicates": 2000
+      },
+      "I2_specific_limitation.raw_agreement": {
+        "ci95_low": 0.8286,
+        "ci95_high": 0.9714,
+        "boot_mean": 0.9002,
+        "n_valid_replicates": 2000
+      },
+      "I3_ethical_risks.macro_f1": {
+        "ci95_low": 0.7312,
+        "ci95_high": 0.9239,
+        "boot_mean": 0.836,
+        "n_valid_replicates": 2000
+      },
+      "I3_ethical_risks.macro_f1_all_labels": {
+        "ci95_low": 0.7312,
+        "ci95_high": 0.9239,
+        "boot_mean": 0.836,
+        "n_valid_replicates": 2000
+      },
+      "I3_ethical_risks.raw_agreement": {
+        "ci95_low": 0.7714,
+        "ci95_high": 0.9286,
+        "boot_mean": 0.8564,
+        "n_valid_replicates": 2000
+      },
+      "I4_computational_budget.macro_f1": {
+        "ci95_low": 0.8332,
+        "ci95_high": 0.9707,
+        "boot_mean": 0.908,
+        "n_valid_replicates": 2000
+      },
+      "I4_computational_budget.macro_f1_all_labels": {
+        "ci95_low": 0.6258,
+        "ci95_high": 0.9508,
+        "boot_mean": 0.7103,
+        "n_valid_replicates": 2000
+      },
+      "I4_computational_budget.raw_agreement": {
+        "ci95_low": 0.8286,
+        "ci95_high": 0.9571,
+        "boot_mean": 0.8998,
+        "n_valid_replicates": 2000
+      },
+      "I5_asset_licensing.macro_f1": {
+        "ci95_low": 0.6871,
+        "ci95_high": 0.9133,
+        "boot_mean": 0.8031,
+        "n_valid_replicates": 2000
+      },
+      "I5_asset_licensing.macro_f1_all_labels": {
+        "ci95_low": 0.6871,
+        "ci95_high": 0.9133,
+        "boot_mean": 0.8031,
+        "n_valid_replicates": 2000
+      },
+      "I5_asset_licensing.raw_agreement": {
+        "ci95_low": 0.8139,
+        "ci95_high": 0.9571,
+        "boot_mean": 0.8857,
+        "n_valid_replicates": 2000
+      },
+      "I6_ai_assistance.macro_f1": {
+        "ci95_low": 0.7384,
+        "ci95_high": 1.0,
+        "boot_mean": 0.9032,
+        "n_valid_replicates": 2000
+      },
+      "I6_ai_assistance.macro_f1_all_labels": {
+        "ci95_low": 0.4926,
+        "ci95_high": 1.0,
+        "boot_mean": 0.6409,
+        "n_valid_replicates": 2000
+      },
+      "I6_ai_assistance.raw_agreement": {
+        "ci95_low": 0.9,
+        "ci95_high": 1.0,
+        "boot_mean": 0.957,
+        "n_valid_replicates": 2000
+      },
+      "overall.mean_item_macro_f1": {
+        "ci95_low": 0.7683,
+        "ci95_high": 0.8933,
+        "boot_mean": 0.8355,
+        "n_valid_replicates": 2000
+      },
+      "overall.mean_item_macro_f1_all_labels": {
+        "ci95_low": 0.6408,
+        "ci95_high": 0.8097,
+        "boot_mean": 0.7167,
+        "n_valid_replicates": 2000
+      },
+      "overall.pooled_cohens_kappa": {
+        "ci95_low": 0.8242,
+        "ci95_high": 0.9037,
+        "boot_mean": 0.8647,
+        "n_valid_replicates": 2000
+      },
+      "overall.pooled_raw_agreement": {
+        "ci95_low": 0.8786,
+        "ci95_high": 0.9334,
+        "boot_mean": 0.907,
+        "n_valid_replicates": 2000
+      }
+    }
+  },
+  "bootstrap_year_stratified": {
+    "method": "year x track stratified paper-level bootstrap, percentile 95% CI (secondary / sensitivity)",
+    "stratified": true,
+    "n_boot": 2000,
+    "seed": 42,
+    "strata": {
+      "2020_Findings": 4,
+      "2020_Main": 6,
+      "2021_Findings": 3,
+      "2021_Main": 7,
+      "2022_Findings": 4,
+      "2022_Main": 6,
+      "2023_Findings": 5,
+      "2023_Main": 5,
+      "2024_Findings": 4,
+      "2024_Main": 6,
+      "2025_Findings": 4,
+      "2025_Main": 6,
+      "2026_Findings": 5,
+      "2026_Main": 5
+    },
+    "point_estimates": {
+      "I1_limitations_section.macro_f1": 0.8734,
+      "I1_limitations_section.macro_f1_all_labels": 0.655,
+      "I1_limitations_section.raw_agreement": 0.9429,
+      "I2_specific_limitation.macro_f1": 0.7074,
+      "I2_specific_limitation.macro_f1_all_labels": 0.5306,
+      "I2_specific_limitation.raw_agreement": 0.9,
+      "I3_ethical_risks.macro_f1": 0.8414,
+      "I3_ethical_risks.macro_f1_all_labels": 0.8414,
+      "I3_ethical_risks.raw_agreement": 0.8571,
+      "I4_computational_budget.macro_f1": 0.9099,
+      "I4_computational_budget.macro_f1_all_labels": 0.6824,
+      "I4_computational_budget.raw_agreement": 0.9,
+      "I5_asset_licensing.macro_f1": 0.8091,
+      "I5_asset_licensing.macro_f1_all_labels": 0.8091,
+      "I5_asset_licensing.raw_agreement": 0.8857,
+      "I6_ai_assistance.macro_f1": 0.9087,
+      "I6_ai_assistance.macro_f1_all_labels": 0.6058,
+      "I6_ai_assistance.raw_agreement": 0.9571,
+      "overall.mean_item_macro_f1": 0.8417,
+      "overall.mean_item_macro_f1_all_labels": 0.6874,
+      "overall.pooled_raw_agreement": 0.9071,
+      "overall.pooled_cohens_kappa": 0.8651
+    },
+    "cis": {
+      "I1_limitations_section.macro_f1": {
+        "ci95_low": 0.7114,
+        "ci95_high": 0.9965,
+        "boot_mean": 0.8662,
+        "n_valid_replicates": 2000
+      },
+      "I1_limitations_section.macro_f1_all_labels": {
+        "ci95_low": 0.5503,
+        "ci95_high": 0.962,
+        "boot_mean": 0.7249,
+        "n_valid_replicates": 2000
+      },
+      "I1_limitations_section.raw_agreement": {
+        "ci95_low": 0.8857,
+        "ci95_high": 0.9857,
+        "boot_mean": 0.9434,
+        "n_valid_replicates": 2000
+      },
+      "I2_specific_limitation.macro_f1": {
+        "ci95_low": 0.4785,
+        "ci95_high": 0.8852,
+        "boot_mean": 0.6969,
+        "n_valid_replicates": 2000
+      },
+      "I2_specific_limitation.macro_f1_all_labels": {
+        "ci95_low": 0.3589,
+        "ci95_high": 0.8357,
+        "boot_mean": 0.5735,
+        "n_valid_replicates": 2000
+      },
+      "I2_specific_limitation.raw_agreement": {
+        "ci95_low": 0.8429,
+        "ci95_high": 0.9571,
+        "boot_mean": 0.9005,
+        "n_valid_replicates": 2000
+      },
+      "I3_ethical_risks.macro_f1": {
+        "ci95_low": 0.7509,
+        "ci95_high": 0.9167,
+        "boot_mean": 0.8387,
+        "n_valid_replicates": 2000
+      },
+      "I3_ethical_risks.macro_f1_all_labels": {
+        "ci95_low": 0.7509,
+        "ci95_high": 0.9167,
+        "boot_mean": 0.8387,
+        "n_valid_replicates": 2000
+      },
+      "I3_ethical_risks.raw_agreement": {
+        "ci95_low": 0.7857,
+        "ci95_high": 0.9286,
+        "boot_mean": 0.8577,
+        "n_valid_replicates": 2000
+      },
+      "I4_computational_budget.macro_f1": {
+        "ci95_low": 0.8433,
+        "ci95_high": 0.9701,
+        "boot_mean": 0.9091,
+        "n_valid_replicates": 2000
+      },
+      "I4_computational_budget.macro_f1_all_labels": {
+        "ci95_low": 0.6333,
+        "ci95_high": 0.9521,
+        "boot_mean": 0.7064,
+        "n_valid_replicates": 2000
+      },
+      "I4_computational_budget.raw_agreement": {
+        "ci95_low": 0.8286,
+        "ci95_high": 0.9571,
+        "boot_mean": 0.9009,
+        "n_valid_replicates": 2000
+      },
+      "I5_asset_licensing.macro_f1": {
+        "ci95_low": 0.6919,
+        "ci95_high": 0.9004,
+        "boot_mean": 0.8021,
+        "n_valid_replicates": 2000
+      },
+      "I5_asset_licensing.macro_f1_all_labels": {
+        "ci95_low": 0.6919,
+        "ci95_high": 0.9004,
+        "boot_mean": 0.8021,
+        "n_valid_replicates": 2000
+      },
+      "I5_asset_licensing.raw_agreement": {
+        "ci95_low": 0.8143,
+        "ci95_high": 0.9429,
+        "boot_mean": 0.8859,
+        "n_valid_replicates": 2000
+      },
+      "I6_ai_assistance.macro_f1": {
+        "ci95_low": 0.7384,
+        "ci95_high": 1.0,
+        "boot_mean": 0.9007,
+        "n_valid_replicates": 2000
+      },
+      "I6_ai_assistance.macro_f1_all_labels": {
+        "ci95_low": 0.4924,
+        "ci95_high": 1.0,
+        "boot_mean": 0.6335,
+        "n_valid_replicates": 2000
+      },
+      "I6_ai_assistance.raw_agreement": {
+        "ci95_low": 0.9143,
+        "ci95_high": 1.0,
+        "boot_mean": 0.9566,
+        "n_valid_replicates": 2000
+      },
+      "overall.mean_item_macro_f1": {
+        "ci95_low": 0.7725,
+        "ci95_high": 0.8927,
+        "boot_mean": 0.8356,
+        "n_valid_replicates": 2000
+      },
+      "overall.mean_item_macro_f1_all_labels": {
+        "ci95_low": 0.6399,
+        "ci95_high": 0.8013,
+        "boot_mean": 0.7132,
+        "n_valid_replicates": 2000
+      },
+      "overall.pooled_cohens_kappa": {
+        "ci95_low": 0.8285,
+        "ci95_high": 0.9016,
+        "boot_mean": 0.8654,
+        "n_valid_replicates": 2000
+      },
+      "overall.pooled_raw_agreement": {
+        "ci95_low": 0.881,
+        "ci95_high": 0.9333,
+        "boot_mean": 0.9075,
+        "n_valid_replicates": 2000
+      }
+    }
+  },
+  "error_rates": {
+    "by_year": {
+      "2020": {
+        "pooled": {
+          "k": 7,
+          "n": 60,
+          "rate": 0.1167,
+          "ci95_low": 0.0577,
+          "ci95_high": 0.2218,
+          "ci_method": "Wilson score",
+          "n_papers": 10,
+          "evaluator_uncertain": 0
+        },
+        "I1_limitations_section": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95_low": 0.1078,
+          "ci95_high": 0.6032,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        }
+      },
+      "2021": {
+        "pooled": {
+          "k": 7,
+          "n": 60,
+          "rate": 0.1167,
+          "ci95_low": 0.0577,
+          "ci95_high": 0.2218,
+          "ci_method": "Wilson score",
+          "n_papers": 10,
+          "evaluator_uncertain": 0
+        },
+        "I1_limitations_section": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95_low": 0.1078,
+          "ci95_high": 0.6032,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        }
+      },
+      "2022": {
+        "pooled": {
+          "k": 3,
+          "n": 60,
+          "rate": 0.05,
+          "ci95_low": 0.0171,
+          "ci95_high": 0.137,
+          "ci_method": "Wilson score",
+          "n_papers": 10,
+          "evaluator_uncertain": 1
+        },
+        "I1_limitations_section": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        }
+      },
+      "2023": {
+        "pooled": {
+          "k": 6,
+          "n": 60,
+          "rate": 0.1,
+          "ci95_low": 0.0466,
+          "ci95_high": 0.2015,
+          "ci_method": "Wilson score",
+          "n_papers": 10,
+          "evaluator_uncertain": 2
+        },
+        "I1_limitations_section": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        }
+      },
+      "2024": {
+        "pooled": {
+          "k": 6,
+          "n": 60,
+          "rate": 0.1,
+          "ci95_low": 0.0466,
+          "ci95_high": 0.2015,
+          "ci_method": "Wilson score",
+          "n_papers": 10,
+          "evaluator_uncertain": 1
+        },
+        "I1_limitations_section": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95_low": 0.1078,
+          "ci95_high": 0.6032,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        }
+      },
+      "2025": {
+        "pooled": {
+          "k": 3,
+          "n": 60,
+          "rate": 0.05,
+          "ci95_low": 0.0171,
+          "ci95_high": 0.137,
+          "ci_method": "Wilson score",
+          "n_papers": 10,
+          "evaluator_uncertain": 0
+        },
+        "I1_limitations_section": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        }
+      },
+      "2026": {
+        "pooled": {
+          "k": 7,
+          "n": 60,
+          "rate": 0.1167,
+          "ci95_low": 0.0577,
+          "ci95_high": 0.2218,
+          "ci_method": "Wilson score",
+          "n_papers": 10,
+          "evaluator_uncertain": 2
+        },
+        "I1_limitations_section": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.2775,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95_low": 0.0179,
+          "ci95_high": 0.4042,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95_low": 0.0567,
+          "ci95_high": 0.5098,
+          "ci_method": "Wilson score"
+        }
+      }
+    },
+    "by_period": {
+      "2020-2021": {
+        "pooled": {
+          "k": 14,
+          "n": 120,
+          "rate": 0.1167,
+          "ci95_low": 0.0708,
+          "ci95_high": 0.1863,
+          "ci_method": "Wilson score",
+          "n_papers": 20,
+          "evaluator_uncertain": 0
+        },
+        "I1_limitations_section": {
+          "k": 3,
+          "n": 20,
+          "rate": 0.15,
+          "ci95_low": 0.0524,
+          "ci95_high": 0.3604,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 5,
+          "n": 20,
+          "rate": 0.25,
+          "ci95_low": 0.1119,
+          "ci95_high": 0.4687,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 2,
+          "n": 20,
+          "rate": 0.1,
+          "ci95_low": 0.0279,
+          "ci95_high": 0.301,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 1,
+          "n": 20,
+          "rate": 0.05,
+          "ci95_low": 0.0089,
+          "ci95_high": 0.2361,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 3,
+          "n": 20,
+          "rate": 0.15,
+          "ci95_low": 0.0524,
+          "ci95_high": 0.3604,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.1611,
+          "ci_method": "Wilson score"
+        }
+      },
+      "2022-2026": {
+        "pooled": {
+          "k": 25,
+          "n": 300,
+          "rate": 0.0833,
+          "ci95_low": 0.0571,
+          "ci95_high": 0.1201,
+          "ci_method": "Wilson score",
+          "n_papers": 50,
+          "evaluator_uncertain": 6
+        },
+        "I1_limitations_section": {
+          "k": 1,
+          "n": 50,
+          "rate": 0.02,
+          "ci95_low": 0.0035,
+          "ci95_high": 0.105,
+          "ci_method": "Wilson score"
+        },
+        "I2_specific_limitation": {
+          "k": 2,
+          "n": 50,
+          "rate": 0.04,
+          "ci95_low": 0.011,
+          "ci95_high": 0.1346,
+          "ci_method": "Wilson score"
+        },
+        "I3_ethical_risks": {
+          "k": 8,
+          "n": 50,
+          "rate": 0.16,
+          "ci95_low": 0.0834,
+          "ci95_high": 0.2851,
+          "ci_method": "Wilson score"
+        },
+        "I4_computational_budget": {
+          "k": 6,
+          "n": 50,
+          "rate": 0.12,
+          "ci95_low": 0.0562,
+          "ci95_high": 0.238,
+          "ci_method": "Wilson score"
+        },
+        "I5_asset_licensing": {
+          "k": 5,
+          "n": 50,
+          "rate": 0.1,
+          "ci95_low": 0.0435,
+          "ci95_high": 0.2136,
+          "ci_method": "Wilson score"
+        },
+        "I6_ai_assistance": {
+          "k": 3,
+          "n": 50,
+          "rate": 0.06,
+          "ci95_low": 0.0206,
+          "ci95_high": 0.1622,
+          "ci_method": "Wilson score"
+        }
+      }
+    },
+    "overall": {
+      "pooled": {
+        "k": 39,
+        "n": 420,
+        "rate": 0.0929,
+        "ci95_low": 0.0687,
+        "ci95_high": 0.1244,
+        "ci_method": "Wilson score",
+        "n_papers": 70,
+        "evaluator_uncertain": 6
+      },
+      "I1_limitations_section": {
+        "k": 4,
+        "n": 70,
+        "rate": 0.0571,
+        "ci95_low": 0.0224,
+        "ci95_high": 0.1379,
+        "ci_method": "Wilson score"
+      },
+      "I2_specific_limitation": {
+        "k": 7,
+        "n": 70,
+        "rate": 0.1,
+        "ci95_low": 0.0493,
+        "ci95_high": 0.1923,
+        "ci_method": "Wilson score"
+      },
+      "I3_ethical_risks": {
+        "k": 10,
+        "n": 70,
+        "rate": 0.1429,
+        "ci95_low": 0.0795,
+        "ci95_high": 0.2434,
+        "ci_method": "Wilson score"
+      },
+      "I4_computational_budget": {
+        "k": 7,
+        "n": 70,
+        "rate": 0.1,
+        "ci95_low": 0.0493,
+        "ci95_high": 0.1923,
+        "ci_method": "Wilson score"
+      },
+      "I5_asset_licensing": {
+        "k": 8,
+        "n": 70,
+        "rate": 0.1143,
+        "ci95_low": 0.0591,
+        "ci95_high": 0.2096,
+        "ci_method": "Wilson score"
+      },
+      "I6_ai_assistance": {
+        "k": 3,
+        "n": 70,
+        "rate": 0.0429,
+        "ci95_low": 0.0147,
+        "ci95_high": 0.1186,
+        "ci_method": "Wilson score"
+      }
+    }
+  },
+  "disagreement_direction": {
+    "scale": "not_reported < explicitly_reported_inadequate < adequately_reported",
+    "by_year": {
+      "2020": {
+        "agree": 53,
+        "evaluator_higher": 7,
+        "evaluator_lower": 0,
+        "other_non_ordinal": 0
+      },
+      "2021": {
+        "agree": 53,
+        "evaluator_higher": 5,
+        "evaluator_lower": 1,
+        "other_non_ordinal": 1
+      },
+      "2022": {
+        "agree": 57,
+        "evaluator_higher": 0,
+        "evaluator_lower": 0,
+        "other_non_ordinal": 3
+      },
+      "2023": {
+        "agree": 54,
+        "evaluator_higher": 4,
+        "evaluator_lower": 0,
+        "other_non_ordinal": 2
+      },
+      "2024": {
+        "agree": 54,
+        "evaluator_higher": 5,
+        "evaluator_lower": 0,
+        "other_non_ordinal": 1
+      },
+      "2025": {
+        "agree": 57,
+        "evaluator_higher": 0,
+        "evaluator_lower": 2,
+        "other_non_ordinal": 1
+      },
+      "2026": {
+        "agree": 53,
+        "evaluator_higher": 4,
+        "evaluator_lower": 1,
+        "other_non_ordinal": 2
+      }
+    },
+    "by_period": {
+      "2020-2021": {
+        "agree": 106,
+        "evaluator_higher": 12,
+        "evaluator_lower": 1,
+        "other_non_ordinal": 1
+      },
+      "2022-2026": {
+        "agree": 275,
+        "evaluator_higher": 13,
+        "evaluator_lower": 3,
+        "other_non_ordinal": 9
+      }
+    },
+    "by_item": {
+      "I1_limitations_section": {
+        "agree": 66,
+        "evaluator_higher": 3,
+        "evaluator_lower": 0,
+        "other_non_ordinal": 1
+      },
+      "I2_specific_limitation": {
+        "agree": 63,
+        "evaluator_higher": 5,
+        "evaluator_lower": 1,
+        "other_non_ordinal": 1
+      },
+      "I3_ethical_risks": {
+        "agree": 60,
+        "evaluator_higher": 5,
+        "evaluator_lower": 1,
+        "other_non_ordinal": 4
+      },
+      "I4_computational_budget": {
+        "agree": 63,
+        "evaluator_higher": 4,
+        "evaluator_lower": 1,
+        "other_non_ordinal": 2
+      },
+      "I5_asset_licensing": {
+        "agree": 62,
+        "evaluator_higher": 7,
+        "evaluator_lower": 1,
+        "other_non_ordinal": 0
+      },
+      "I6_ai_assistance": {
+        "agree": 67,
+        "evaluator_higher": 1,
+        "evaluator_lower": 0,
+        "other_non_ordinal": 2
+      }
+    }
+  },
+  "quote_evidence_check": {
+    "definition": "evaluator quote vs the two human evidence spans: shared 5-word sequence (or containment), same page number, or shared section-name word in the location",
+    "n_evaluator_quotes_with_human_evidence": 289,
+    "overall": {
+      "n": 289,
+      "span_overlap": {
+        "k": 240,
+        "n": 289,
+        "rate": 0.8304,
+        "ci95_low": 0.7829,
+        "ci95_high": 0.8693,
+        "ci_method": "Wilson score"
+      },
+      "same_page": {
+        "k": 250,
+        "n": 289,
+        "rate": 0.8651,
+        "ci95_low": 0.8208,
+        "ci95_high": 0.8997,
+        "ci_method": "Wilson score"
+      },
+      "same_section": {
+        "k": 227,
+        "n": 289,
+        "rate": 0.7855,
+        "ci95_low": 0.7346,
+        "ci95_high": 0.8289,
+        "ci_method": "Wilson score"
+      },
+      "overlap_or_same_page_or_section": {
+        "k": 260,
+        "n": 289,
+        "rate": 0.8997,
+        "ci95_low": 0.8596,
+        "ci95_high": 0.9292,
+        "ci_method": "Wilson score"
+      },
+      "supported_and_label_agrees": {
+        "k": 250,
+        "n": 289,
+        "rate": 0.8651,
+        "ci95_low": 0.8208,
+        "ci95_high": 0.8997,
+        "ci_method": "Wilson score"
+      }
+    },
+    "label_agrees": {
+      "n": 257,
+      "span_overlap": {
+        "k": 231,
+        "n": 257,
+        "rate": 0.8988,
+        "ci95_low": 0.8559,
+        "ci95_high": 0.93,
+        "ci_method": "Wilson score"
+      },
+      "same_page": {
+        "k": 240,
+        "n": 257,
+        "rate": 0.9339,
+        "ci95_low": 0.8966,
+        "ci95_high": 0.9583,
+        "ci_method": "Wilson score"
+      },
+      "same_section": {
+        "k": 218,
+        "n": 257,
+        "rate": 0.8482,
+        "ci95_low": 0.7993,
+        "ci95_high": 0.887,
+        "ci_method": "Wilson score"
+      },
+      "overlap_or_same_page_or_section": {
+        "k": 250,
+        "n": 257,
+        "rate": 0.9728,
+        "ci95_low": 0.9449,
+        "ci95_high": 0.9867,
+        "ci_method": "Wilson score"
+      },
+      "supported_and_label_agrees": {
+        "k": 250,
+        "n": 257,
+        "rate": 0.9728,
+        "ci95_low": 0.9449,
+        "ci95_high": 0.9867,
+        "ci_method": "Wilson score"
+      }
+    },
+    "label_disagrees": {
+      "n": 32,
+      "span_overlap": {
+        "k": 9,
+        "n": 32,
+        "rate": 0.2812,
+        "ci95_low": 0.1556,
+        "ci95_high": 0.4537,
+        "ci_method": "Wilson score"
+      },
+      "same_page": {
+        "k": 10,
+        "n": 32,
+        "rate": 0.3125,
+        "ci95_low": 0.1795,
+        "ci95_high": 0.4857,
+        "ci_method": "Wilson score"
+      },
+      "same_section": {
+        "k": 9,
+        "n": 32,
+        "rate": 0.2812,
+        "ci95_low": 0.1556,
+        "ci95_high": 0.4537,
+        "ci_method": "Wilson score"
+      },
+      "overlap_or_same_page_or_section": {
+        "k": 10,
+        "n": 32,
+        "rate": 0.3125,
+        "ci95_low": 0.1795,
+        "ci95_high": 0.4857,
+        "ci_method": "Wilson score"
+      },
+      "supported_and_label_agrees": {
+        "k": 0,
+        "n": 32,
+        "rate": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.1072,
+        "ci_method": "Wilson score"
+      }
+    },
+    "by_item": {
+      "I1_limitations_section": {
+        "n": 66,
+        "span_overlap": {
+          "k": 61,
+          "n": 66,
+          "rate": 0.9242,
+          "ci95_low": 0.8346,
+          "ci95_high": 0.9672,
+          "ci_method": "Wilson score"
+        },
+        "same_page": {
+          "k": 60,
+          "n": 66,
+          "rate": 0.9091,
+          "ci95_low": 0.8155,
+          "ci95_high": 0.9577,
+          "ci_method": "Wilson score"
+        },
+        "same_section": {
+          "k": 60,
+          "n": 66,
+          "rate": 0.9091,
+          "ci95_low": 0.8155,
+          "ci95_high": 0.9577,
+          "ci_method": "Wilson score"
+        },
+        "overlap_or_same_page_or_section": {
+          "k": 62,
+          "n": 66,
+          "rate": 0.9394,
+          "ci95_low": 0.8543,
+          "ci95_high": 0.9762,
+          "ci_method": "Wilson score"
+        },
+        "supported_and_label_agrees": {
+          "k": 61,
+          "n": 66,
+          "rate": 0.9242,
+          "ci95_low": 0.8346,
+          "ci95_high": 0.9672,
+          "ci_method": "Wilson score"
+        }
+      },
+      "I2_specific_limitation": {
+        "n": 67,
+        "span_overlap": {
+          "k": 51,
+          "n": 67,
+          "rate": 0.7612,
+          "ci95_low": 0.6467,
+          "ci95_high": 0.8473,
+          "ci_method": "Wilson score"
+        },
+        "same_page": {
+          "k": 55,
+          "n": 67,
+          "rate": 0.8209,
+          "ci95_low": 0.7125,
+          "ci95_high": 0.8945,
+          "ci_method": "Wilson score"
+        },
+        "same_section": {
+          "k": 56,
+          "n": 67,
+          "rate": 0.8358,
+          "ci95_low": 0.7294,
+          "ci95_high": 0.9058,
+          "ci_method": "Wilson score"
+        },
+        "overlap_or_same_page_or_section": {
+          "k": 59,
+          "n": 67,
+          "rate": 0.8806,
+          "ci95_low": 0.7817,
+          "ci95_high": 0.9382,
+          "ci_method": "Wilson score"
+        },
+        "supported_and_label_agrees": {
+          "k": 57,
+          "n": 67,
+          "rate": 0.8507,
+          "ci95_low": 0.7466,
+          "ci95_high": 0.9169,
+          "ci_method": "Wilson score"
+        }
+      },
+      "I3_ethical_risks": {
+        "n": 36,
+        "span_overlap": {
+          "k": 29,
+          "n": 36,
+          "rate": 0.8056,
+          "ci95_low": 0.6497,
+          "ci95_high": 0.9025,
+          "ci_method": "Wilson score"
+        },
+        "same_page": {
+          "k": 33,
+          "n": 36,
+          "rate": 0.9167,
+          "ci95_low": 0.7817,
+          "ci95_high": 0.9713,
+          "ci_method": "Wilson score"
+        },
+        "same_section": {
+          "k": 33,
+          "n": 36,
+          "rate": 0.9167,
+          "ci95_low": 0.7817,
+          "ci95_high": 0.9713,
+          "ci_method": "Wilson score"
+        },
+        "overlap_or_same_page_or_section": {
+          "k": 34,
+          "n": 36,
+          "rate": 0.9444,
+          "ci95_low": 0.8186,
+          "ci95_high": 0.9846,
+          "ci_method": "Wilson score"
+        },
+        "supported_and_label_agrees": {
+          "k": 31,
+          "n": 36,
+          "rate": 0.8611,
+          "ci95_low": 0.7134,
+          "ci95_high": 0.9392,
+          "ci_method": "Wilson score"
+        }
+      },
+      "I4_computational_budget": {
+        "n": 48,
+        "span_overlap": {
+          "k": 43,
+          "n": 48,
+          "rate": 0.8958,
+          "ci95_low": 0.7783,
+          "ci95_high": 0.9547,
+          "ci_method": "Wilson score"
+        },
+        "same_page": {
+          "k": 41,
+          "n": 48,
+          "rate": 0.8542,
+          "ci95_low": 0.7283,
+          "ci95_high": 0.9275,
+          "ci_method": "Wilson score"
+        },
+        "same_section": {
+          "k": 25,
+          "n": 48,
+          "rate": 0.5208,
+          "ci95_low": 0.3833,
+          "ci95_high": 0.6553,
+          "ci_method": "Wilson score"
+        },
+        "overlap_or_same_page_or_section": {
+          "k": 44,
+          "n": 48,
+          "rate": 0.9167,
+          "ci95_low": 0.8045,
+          "ci95_high": 0.9671,
+          "ci_method": "Wilson score"
+        },
+        "supported_and_label_agrees": {
+          "k": 41,
+          "n": 48,
+          "rate": 0.8542,
+          "ci95_low": 0.7283,
+          "ci95_high": 0.9275,
+          "ci_method": "Wilson score"
+        }
+      },
+      "I5_asset_licensing": {
+        "n": 65,
+        "span_overlap": {
+          "k": 50,
+          "n": 65,
+          "rate": 0.7692,
+          "ci95_low": 0.6536,
+          "ci95_high": 0.8549,
+          "ci_method": "Wilson score"
+        },
+        "same_page": {
+          "k": 55,
+          "n": 65,
+          "rate": 0.8462,
+          "ci95_low": 0.7394,
+          "ci95_high": 0.9142,
+          "ci_method": "Wilson score"
+        },
+        "same_section": {
+          "k": 47,
+          "n": 65,
+          "rate": 0.7231,
+          "ci95_low": 0.6042,
+          "ci95_high": 0.8171,
+          "ci_method": "Wilson score"
+        },
+        "overlap_or_same_page_or_section": {
+          "k": 55,
+          "n": 65,
+          "rate": 0.8462,
+          "ci95_low": 0.7394,
+          "ci95_high": 0.9142,
+          "ci_method": "Wilson score"
+        },
+        "supported_and_label_agrees": {
+          "k": 55,
+          "n": 65,
+          "rate": 0.8462,
+          "ci95_low": 0.7394,
+          "ci95_high": 0.9142,
+          "ci_method": "Wilson score"
+        }
+      },
+      "I6_ai_assistance": {
+        "n": 7,
+        "span_overlap": {
+          "k": 6,
+          "n": 7,
+          "rate": 0.8571,
+          "ci95_low": 0.4869,
+          "ci95_high": 0.9743,
+          "ci_method": "Wilson score"
+        },
+        "same_page": {
+          "k": 6,
+          "n": 7,
+          "rate": 0.8571,
+          "ci95_low": 0.4869,
+          "ci95_high": 0.9743,
+          "ci_method": "Wilson score"
+        },
+        "same_section": {
+          "k": 6,
+          "n": 7,
+          "rate": 0.8571,
+          "ci95_low": 0.4869,
+          "ci95_high": 0.9743,
+          "ci_method": "Wilson score"
+        },
+        "overlap_or_same_page_or_section": {
+          "k": 6,
+          "n": 7,
+          "rate": 0.8571,
+          "ci95_low": 0.4869,
+          "ci95_high": 0.9743,
+          "ci_method": "Wilson score"
+        },
+        "supported_and_label_agrees": {
+          "k": 5,
+          "n": 7,
+          "rate": 0.7143,
+          "ci95_low": 0.3589,
+          "ci95_high": 0.9178,
+          "ci_method": "Wilson score"
+        }
+      }
+    }
+  },
+  "prompt_example_overlap": {
+    "definition": "units whose anthology_id appears in the text of the same rubric item (examples the LLM prompt contains with their labels and quotes) vs all other units",
+    "rubric_version": "2.0.0",
+    "cited_as_example": {
+      "n_units": 0
+    },
+    "not_cited": {
+      "n_units": 420,
+      "n_papers": 70,
+      "raw_agreement": {
+        "k": 381,
+        "n": 420,
+        "rate": 0.9071,
+        "ci95_low": 0.8756,
+        "ci95_high": 0.9313,
+        "ci_method": "Wilson score"
+      },
+      "cohens_kappa": 0.8651
+    },
+    "examples_in_prompt": false
+  }
+}

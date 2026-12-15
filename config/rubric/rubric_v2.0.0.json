@@ -6,7 +6,7 @@
     "not_reported": "The reporting item applies to the paper (`practice_applies == true`), and the full text (not truncated) contains no section, statement, or mention of the target information in any permitted location.",
     "explicitly_reported_inadequate": "The paper explicitly mentions the topic or includes a relevant heading in a permitted location, but fails substantive adequacy requirements (e.g., generic boilerplate disclaimer, limitations buried without a heading or only in an appendix for I1, hardware name without compute duration/budget for I4, dataset citation/URL without licence name for I5).",
     "adequately_reported": "The paper provides concrete, verifiable evidence in a permitted location satisfying all substantive requirements of the item's decision tree.",
-    "uncertain": "Applicability is undecidable from the paper text (`practice_applies == 'uncertain'`), the PDF parse failed or was truncated at MAX_PAPER_CHARS (120,000 chars) with no positive evidence in the prefix, or an evaluator's quoted span could not be verified in the extracted text."
+    "uncertain": "Applicability is undecidable from the paper text (`practice_applies == 'uncertain'`), the PDF parse failed or was truncated at MAX_PAPER_CHARS (600,000 chars) with no positive evidence in the prefix, or an evaluator's quoted span could not be verified in the extracted text."
   },
   "derived_compliance_rules": {
     "Compliant": "policy_applies == true AND practice_applies == true AND evidence_status == 'adequately_reported'",
@@ -117,7 +117,7 @@
         "explicitly_reported_inadequate": "Contains only generic disclaimers ('Our work has limitations'), pure future-work plans ('We will test more datasets in future work' without stating a boundary/consequence), or disguised strengths.",
         "not_reported": "No discussion of limitations of the authors' work anywhere in the main text or ordinary appendices.",
         "not_applicable": "Never used (`practice_applies` is always `true`).",
-        "uncertain": "Paper text is truncated at 120,000 chars with `not_reported` in the prefix, or quote verification fails."
+        "uncertain": "Paper text is truncated at 600,000 chars with `not_reported` in the prefix, or quote verification fails."
       },
       "positive_examples": [
         {
@@ -282,7 +282,7 @@
         "explicitly_reported_inadequate": "Mentions hardware only without any duration/GPU-hours/energy (e.g., 'trained on an NVIDIA A100 GPU'), OR reports training epochs/steps without hardware or time units.",
         "not_reported": "Runs computational experiments (`practice_applies == true`) but mentions neither hardware infrastructure nor compute duration/budget.",
         "not_applicable": "Position, survey, or purely mathematical paper that performs no computational experiments (`practice_applies == false`).",
-        "uncertain": "Paper text is truncated at 120,000 chars and compute details are not found in the prefix, or quote verification fails."
+        "uncertain": "Paper text is truncated at 600,000 chars and compute details are not found in the prefix, or quote verification fails."
       },
       "positive_examples": [
         {
@@ -362,8 +362,8 @@
         "  -> If YES (`practice_applies = true`):",
         "Q2: Does the paper explicitly name a licence or binding terms of use (e.g., 'MIT License', 'Apache-2.0', 'CC BY 4.0', 'CC BY-SA', 'GPL', 'public domain', 'End User License Agreement (EULA)', 'LDC User Agreement', 'HCP Open Access Data Use Terms', 'LLaMA Community License') for at least one used or released primary artifact (dataset, model, or released code), OR explicitly state that the upstream licence is unspecified/unknown after checking?",
         "  -> If YES: Does it cover the primary released/reused artifacts discussed, or does it name a licence for only one minor reference while leaving its main released/reused datasets completely unaddressed?",
-        "       -> If it names the licence/terms for the paper's released artifact(s) or reused primary datasets/models: code `adequately_reported`.",
-        "       -> If it only says 'publicly available' / gives a bare GitHub URL without naming a licence (or only mentions a licence inside a bibliography title while leaving released/reused datasets unlicensed): code `explicitly_reported_inadequate`.",
+        "       -> If it names the licence/terms for the paper's primary released artifact(s) (when releasing both a new dataset/model and code, at least the primary released dataset/model must be licensed) or reused primary datasets/models: code `adequately_reported`.",
+        "       -> If it only says 'publicly available' / gives a bare GitHub URL without naming a licence (or licenses only a minor script/dependency while leaving its primary released dataset/model with only a URL or 'publicly available', or only mentions a licence inside a bibliography title): code `explicitly_reported_inadequate`.",
         "  -> If NO (mentions datasets/models/code without any availability link or licence mention): code `not_reported`."
       ],
       "criteria": {
@@ -371,7 +371,7 @@
         "explicitly_reported_inadequate": "Provides a repository URL (e.g., GitHub/HuggingFace) or states that datasets/models are 'open-source', 'publicly available', or 'used for research purposes following their licenses' without naming any specific licence or terms of use.",
         "not_reported": "Uses datasets/models (`practice_applies == true`) with no mention of licensing, terms of use, or artifact release terms.",
         "not_applicable": "Paper neither uses nor creates any datasets, models, or code artifacts (`practice_applies == false`).",
-        "uncertain": "Paper text is truncated at 120,000 chars with no licence found in the prefix, or quote verification fails."
+        "uncertain": "Paper text is truncated at 600,000 chars with no licence found in the prefix, or quote verification fails."
       },
       "positive_examples": [
         {
