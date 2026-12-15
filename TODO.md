@@ -6,26 +6,26 @@ Terminy: **2.12** raport z fazy 2 · **16.12** anotacja dev_70 · **5.01** anota
 
 ## Anotacja dev_70 (do 16.12)
 
-- [ ] Każda osoba anotuje 35 prac. Arkusze są w `data/annotations/dev_70/by_annotator/`, pary P1–P6 opisuje `assignment_summary.json`. Wypełniać też kolumnę `minutes_spent`.
-- [ ] Anotacja musi być ślepa: nie oglądać żadnych wyników LLM ani reguł dla tych prac. Ewaluatora na dev uruchamiamy dopiero po zakończeniu anotacji.
-- [ ] Adjudykacja do 19.12, zawsze przez trzecią osobę spoza pary:
+- [x] Każda osoba anotuje 35 prac. Arkusze są w `data/annotations/dev_70/by_annotator/`, pary P1–P6 opisuje `assignment_summary.json`. Wypełniać też kolumnę `minutes_spent`.
+- [x] Anotacja musi być ślepa: nie oglądać żadnych wyników LLM ani reguł dla tych prac. Ewaluatora na dev uruchamiamy dopiero po zakończeniu anotacji.
+- [x] Adjudykacja do 19.12, zawsze przez trzecią osobę spoza pary:
   - P1, P3, P5 → Chodań
   - P2, P6 → Borycki
   - P4 → Guzik
 
   Iwaniuk nie adjudykuje, bo uruchamia ewaluator i widzi jego predykcje.
 
-- [ ] Doprecyzowanie rubricu v2.1 przed startem: częściowe ujawnienie licencji w I5 i formularz sprawdzania, czy cytat uzasadnia etykietę (Chodań, W1).
+- [x] Doprecyzowanie rubricu v2.1 przed startem: częściowe ujawnienie licencji w I5 i formularz sprawdzania, czy cytat uzasadnia etykietę (Chodań, W1; formularz w `docs/phase3/quote_audit_template.csv`).
 
 ## Walidacja i zamrożenie ewaluatora (17–23.12)
 
-- [ ] Uruchomić zamrożony protokół na dev_70: muse-ember, wejście zanonimizowane, effort medium, rubric bez przykładów, 3 powtórzenia + głosowanie większościowe. Do tego DeepSeek jako kontrola odporności. Komendy (Makefile ma split `pilot_14` wpisany na sztywno, więc uruchamiać bezpośrednio albo dodać target `dev-llm`):
-      `uv run python scripts/05_run_llm.py --split dev_70 --model meta/muse-ember --repeats 3 --rubric-examples none`
-      `uv run python scripts/05_run_llm.py --split dev_70 --model deepseek/deepseek-v4.1-flash --rubric-examples none`
+- [ ] Uruchomić zamrożony protokół na dev_70: muse-ember-1.1:free, wejście zanonimizowane, effort medium, rubric bez przykładów, 3 powtórzenia + głosowanie większościowe. Do tego DeepSeek (`deepseek-v4.1-flash-1214`) jako kontrola odporności. Komendy (Makefile ma split `pilot_14` wpisany na sztywno, więc uruchamiać bezpośrednio albo dodać target `dev-llm`):
+      `uv run python scripts/05_run_llm.py --split dev_70 --model meta/muse-ember-1.1:free --repeats 3 --rubric-examples none`
+      `uv run python scripts/05_run_llm.py --split dev_70 --model deepseek/deepseek-v4.1-flash-1214 --rubric-examples none`
 - [ ] Policzyć na dev: macro-F1 per item z CI, błędy per okres, stabilność, audyt cytatów (`scripts/07_validate.py`, `10_stability.py`).
 - [ ] Item z macro-F1 < 0,80 na dev szacować tylko z etykiet ludzkich. Ta reguła jest zapisana w raporcie.
 - [ ] Zamrozić ewaluator do 23.12: tag w gicie, zapisane hashe promptu i rubricu.
-- [ ] Usunąć sprzeczność dotyczącą limitu znaków: rubric v2 podaje 120k, a obowiązuje `config/llm.toml` z 600k.
+- [x] Usunąć sprzeczność dotyczącą limitu znaków: rubric v2 podaje 120k, a obowiązuje `config/llm.toml` z 600k.
 
 ## Próbka auto_1400 (seria automatyczna, W2–W4)
 

@@ -1,211 +1,694 @@
 batch,deadline,annotator_name,pair_id,paper_index,anthology_id,year,track,title,pdf_url,item_id,item_name,policy_applies_auto,practice_applies_human (true/false/uncertain),evidence_status_human (not_applicable / not_reported / explicitly_reported_inadequate / adequately_reported / uncertain),derived_compliance_human (Compliant / Non-compliant / Not applicable / Uncertain),evidence_quote_human,page_or_section_human,notes,minutes_spent
-dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,,,,,,,
-dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,,,,,,,
+dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Our methods are founded on the principle of self-
+consistency, which relies on sampling multiple
+times for prediction.","Page 5, Limitations (before References)",Dedicated standalone Limitations heading placed after Conclusion and before References.,8
+dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"This approach, however,
+needs additional cost for inference, which may
+not be efficient and eco-friendly.
+Besides, our
+current work is limited to mathematical problems
+and does not explore other types of tasks, such as
+question-answering. Although it is crucial to ex-
+tend our methods to encompass other tasks, this is
+non-trivial due to the inherent difficulty in divid-
+ing certain tasks’ model predictions into distinct
+clusters.","Page 5, Limitations","States concrete limitations (extra sampling inference cost; restriction to math problems) and consequences (inefficiency, difficulty clustering open-ended QA outputs).",
+dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,explicitly_reported_inadequate,Not applicable,"Ethics Statement
+We focus on ethical AI research and strive to
+achieve a balance between technological advance-
+ments and our ethical responsibilities. This work
+studies calibration, which aims to enhance the reli-
+ability of LLMs. Besides, we conduct experiments
+only on publicly available datasets, upholding pri-
+vacy and anonymity rules.","Page 5, Ethics Statement","Low-risk math calibration on GSM8K/MathQA (practice_applies=false); Ethics Statement is generic boilerplate (""publicly available datasets"").",
+dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Runs LLM inference experiments on GSM8K/MathQA/TriviaQA but reports neither hardware nor compute time/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,"Uses GSM8K, MathQA, TriviaQA, Mistral, LLaMA2, and DeBERTa-v3 without naming any license or terms of use.",
+dev_70,2026-12-16,M. Iwaniuk,P2,47,2024.findings-emnlp.349,2024,Findings,Self-Consistency Boosts Calibration for Math Reasoning,https://aclanthology.org/2024.findings-emnlp.349.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+In this section, we start with a common limitation
+of the current parameter-efficient techniques, and
+further, discuss the specific limitation of our meth-
+ods.","Page 9, Limitations (before References)",Dedicated standalone Limitations section placed after Conclusion and before References.,9
+dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"The shared limitation of parameter-efficient tech-
+niques is that they are not computation-efficient;
+These methods choose to directly inherit the pre-
+trained weights of the backbone model and add
+some extra modules, which increases the computa-
+tional cost of these methods during inference.
+Additionally, our method, which relies on the
+unique structure of self-attention, is only applicable
+to attention modules. And thus, not as generic as
+LoRA and adapters.","Page 9, Limitations",States concrete limitations (extra modules increase inference compute cost; reliance on self-attention restricts applicability vs. LoRA/adapters).,
+dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,explicitly_reported_inadequate,Not applicable,"Ethics Statement
+As an efficient method for NLP, we consider our
+work to have a low ethical risk since the outcomes
+of the algorithm mainly depend on the downstream
+applications.","Page 9, Ethics Statement",Low-risk parameter-efficient tuning on GLUE/WebNLG/CoQA (practice_applies=false); Ethics Statement asserts no negative ethical impact without concrete analysis.,
+dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"For the training runtime, if we perform
+the training using 1 Tesla V100 16GB GPU, on
+WebNLG, it will take inducer-tuning and its vari-
+ants around 8 minutes to finish one epoch; on
+CoQA, the time cost is around 160 minute/epoch.
+On MNLI and SST2, the runtime is 120 and 25
+minute/epoch, respectively.","Page 14, Appendix B.3 Training Efficiency and Implementation Details",Reports both hardware (1 Tesla V100 16GB GPU) and quantitative training runtime per epoch across all four datasets.,
+dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"The
+code for our algorithms is publicly available at
+https://github.com/ychen-stat-ml/kernel-
+adapters.","Page 6, Section 5 Experiments",Provides a GitHub URL for released code and uses standard datasets/models without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P2,23,2022.emnlp-main.50,2022,Main,Inducer-tuning: Connecting Prefix-tuning and Adapter-tuning,https://aclanthology.org/2022.emnlp-main.50.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+While our study provides valuable insights, several
+limitations should be considered.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed after Conclusion and before References.,10
+dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Our dataset consists exclusively of German-
+language texts, which may limit the generalizabil-
+ity of our findings to other languages and cultural
+contexts. We observe a rather low inter-annotator
+agreement, suggesting that annotating a political
+shift is difficult and subjective. Thus, the quality of
+samples, both for statement similarity and political
+shift may be comparatively low.","Page 9, Limitations","States concrete limitations (German-only texts, low IAA, LLM/annotator left-leaning bias) and consequences (limited generalizability, lower sample quality, skewed bias patterns).",
+dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"All
+annotators participated willingly without compensation with knowledge of potential publication of anonymized annotations and
+meta-information.","Page 18, Appendix D.3 Inter-Annotator Agreements (and Page 1, Warning & Intro)","Involves human annotators and political bias in fact-checking; includes content warning, discusses ethical risks of LLM truth-assessment, and documents voluntary consent and anonymization.",
+dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"To assess the veracity of claims, we employ six dif-
+ferent language models: GPT-4o mini, OpenAI o4-
+mini, Mixtral 8x22B, DeepSeek R1, Llama 3.3 70B
+and Llama4 Maverick (Brown et al., 2020; Touvron
+et al., 2023; Jiang et al., 2024; Guo et al., 2025).
+Each model evaluates the truthfulness of a given
+claim through three independent runs. Each re-
+sponse is assigned a binary value: 0 for “False” and
+1 for “True”. All models where accessed through
+APIs.","Page 6, Section 4.1 Truthfulness Estimation","Names commercial/API models and access via APIs, but omits runtime, latency, total token count, or API cost.",
+dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,1https://github.com/XplaiNLP/PolBiX,"Page 2, Footnote 1",Provides a GitHub URL for the PolBiX artifact without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P3,57,2025.findings-emnlp.932,2025,Findings,PolBiX: Detecting LLMs’ Political Bias in Fact-Checking through X-phemisms,https://aclanthology.org/2025.findings-emnlp.932.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,adequately_reported,Not applicable,"Furthermore, we used Cursor6 for the construction of diagrams and ChatGPT7 to
+assist with a few specific formulations in the paper.","Page 19, Appendix E Technical Setup","Explicitly discloses AI tools (Cursor, ChatGPT) and their specific scope (diagram construction and a few paper formulations).",
+dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Even though we try our best to guarantee high anno-
+tation quality, inaccurate labels may still exist.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed before References.,9
+dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Also, the real-world end-to-end actions
+graphs construction involves the whole pipeline
+and will inevitably face the error propagation prob-
+lem.","Page 9, Limitations","Identifies concrete pipeline assumption/failure mode (end-to-end action graph construction) and consequence (error propagation, plus possible inaccurate labels).",
+dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"Ethics Statement
+We notice that our data source comes from open
+access publications and we make our dataset pub-
+licly available, but further use might also fall into
+potential limitations required by certain journals.
+Besides, in our annotation process, all the annota-
+tors are paid as research assistants following the
+campus policy.","Page 9, Ethics Statement",Addresses journal redistribution/copyright limitations for scraped articles and documents fair compensation of human annotators.,
+dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"The models are implemented in PyTorch12,
+and a Tesla P40 with 24GB RAM is used for all ex-
+periments. The model takes around half-hour, one
+hour, and three hours for the training of sentence,
+entity, and relation tasks for 10 to 50 epochs.","Page 12, Appendix C Experimental settings","Reports both GPU hardware (Tesla P40 24GB) and wall-clock training durations (0.5h, 1h, 3h) for the tasks.",
+dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,1https://github.com/Xianjun-Yang/PcMSP,"Page 1, Footnote 1 (and Page 9, Ethics Statement)","Provides a GitHub URL and notes possible journal limitations, but does not name any specific license for the released corpus or code.",
+dev_70,2026-12-16,M. Iwaniuk,P3,29,2022.findings-emnlp.446,2022,Findings,PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text,https://aclanthology.org/2022.findings-emnlp.446.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+MemeScope is designed for fine-grained diagno-
+sis rather than large-scale pretraining, and its size
+is therefore smaller than web-scale meme collec-
+tions.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed before References.,9
+dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"In addition, our experiments
+focus on three representative open-weight LVLMs
+because our probing and hidden-state patching anal-
+yses require access to internal layer-wise represen-
+tations. This design enables mechanistic analysis,
+but it does not cover closed-source frontier LVLMs
+whose hidden states are inaccessible.","Page 9, Limitations","Explains concrete methodological scope constraints (small diagnostic size, culturally/temporally ambiguous memes, open-weight LVLM requirement) and their consequences (excludes closed-source frontier models).",
+dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"Ethics Statement
+MemeScope is intended for research on multimodal
+pragmatic reasoning and LVLM interpretability.
+Since memes may contain offensive, political, or
+culturally sensitive content, our annotations de-
+scribe pragmatic mechanisms and communicative
+intent without endorsing the underlying messages.
+The dataset is constructed through LLM-assisted
+annotation followed by full human verification to
+reduce hallucinations and misinterpretations.","Page 9, Ethics Statement","Addresses offensive/sensitive meme content, human verification, privacy (no individual identification), and risks of automated moderation.",
+dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"All experiments are conducted on a
+single Nvidia A100-PCIE-40G GPU using Python
+3.10.18 and PyTorch 2.5.1.","Page 15, Appendix B.4 Implementation Details","Reports GPU hardware (1x Nvidia A100-PCIE-40G) but omits runtime, GPU-hours, or compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"We
+do not attempt to identify individuals appearing in
+meme images, and all released metadata and anno-
+tations are intended for research use only. Original
+images remain subject to the access and redistribu-
+tion terms of their source datasets.","Page 9, Ethics Statement","States ""research use only"" and defers to source dataset terms without naming a specific license for the released annotations/scripts.",
+dev_70,2026-12-16,M. Iwaniuk,P1,63,2026.emnlp-main.951,2026,Main,MemeScope: Probing and Causally Localizing Pragmatic Inference in LVLM Meme Understanding,https://aclanthology.org/2026.emnlp-main.951.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript (LLM-assisted annotation is part of dataset creation).,
+dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Our PT-based GEC metric PT-M2 has got the high-
+est correlation with human judgments on GEC
+evaluation tasks.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed after Conclusion and Future Work and before References.,8
+dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"A reason that might limit the
+widespread use of PT-based metrics is that the cal-
+culation speed is slower than that of the traditional
+overlap-based GEC metrics. As PT-M2 uses PT-
+based metrics to score each edit, it takes nearly
+2 minutes to calculate a system score based on a
+single NVIDIA GTX 3080TI card, which is slower
+than the calculation speed of the traditional M2
+score that costs nearly 10 seconds.","Page 9, Limitations",Identifies concrete computational speed limitation (scoring each edit with PT-based metrics takes ~2 min vs ~10s for M2) and its consequence (limits widespread adoption).,
+dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Low-risk GEC evaluation metric study on standard CoNLL14 benchmarks with no human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"it takes nearly
+2 minutes to calculate a system score based on a
+single NVIDIA GTX 3080TI card","Page 9, Limitations",Reports both GPU hardware (single NVIDIA GTX 3080TI) and runtime (~2 minutes per system score).,
+dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"code and scripts are freely available at
+https://github.com/pygongnlp/PT-M2.","Page 1, Abstract / Footnote",Provides a GitHub URL for released code/scripts without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P1,24,2022.emnlp-main.463,2022,Main,Revisiting Grammatical Error Correction Evaluation and Beyond,https://aclanthology.org/2022.emnlp-main.463.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"6
+Limitations
+We were not able to investigate how our method
+scales to larger feature sets","Page 6, Section 6 Limitations (before References)","Dedicated numbered section titled ""6 Limitations"" placed before References.",9
+dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"We were not able to investigate how our method
+scales to larger feature sets (e.g. the tens of thou-
+sands of product IDs in Product Reviews), due to
+constraints on compute (we use an NVIDIA TI-
+TAN X GPU for all experiments). We expect there
+is a point where the parameter budget of the pre-
+ﬁxes and MLP grows larger than the frozen model,
+which would require alternative parameterizations.","Page 6, Section 6 Limitations","States concrete scalability and regularization constraints (compute limits, prefix/MLP parameter budget exceeding frozen model, batch-level regularization) and consequences.",
+dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,not_reported,Non-compliant,,"Entire paper (see Page 9, Appendix A Datasets)",Uses Reddit social-media posts including poster usernames (Appendix A) for user/community adaptation without any ethics or privacy discussion.,
+dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"we use an NVIDIA TI-
+TAN X GPU for all experiments","Page 6, Section 6 Limitations","Reports GPU hardware (NVIDIA TITAN X GPU) but omits training duration, GPU-hours, or compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"Our code is available at https://github.com/
+juliaiwhite/mixed-effects-transformers.","Page 2, Section 1 Introduction",Provides a GitHub URL for released code without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P3,25,2022.emnlp-main.261,2022,Main,Mixed-effects transformers for hierarchical adaptation,https://aclanthology.org/2022.emnlp-main.261.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,explicitly_reported_inadequate,Not applicable,"For example, it is expected
+that Data Augmentation techniques should improve
+outcomes because of the small amount of annotated
+data available in the proposed dataset.","Page 7, Section 5 Conclusions and Future Works",Discusses dataset size limitation inline inside Conclusions and Future Works without a dedicated Limitations heading.,8
+dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,adequately_reported,Not applicable,"For example, it is expected
+that Data Augmentation techniques should improve
+outcomes because of the small amount of annotated
+data available in the proposed dataset.","Page 7, Section 5 Conclusions and Future Works",Identifies concrete limitation (small amount of annotated risky data) and its implication for model outcomes.,
+dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,not_reported,Non-compliant,,Entire paper,"High-risk criminal fraud/collusion detection on public procurement contracts with human-annotated risky entries, but contains no ethics or risk discussion.",
+dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Trains DNN and Bi-LSTM classifiers on procurement text but reports neither hardware nor training runtime/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,"Introduces a new dataset (""will be available for academics researches"") without a repository URL, license, or terms of use.",
+dev_70,2026-12-16,M. Iwaniuk,P3,10,2020.findings-emnlp.143,2020,Findings,Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach,https://aclanthology.org/2020.findings-emnlp.143.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,not_reported,Not applicable,,Entire paper,No Limitations section and no identifiable discussion of limitations of the authors own method.,7
+dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,not_reported,Not applicable,,Entire paper,"No discussion of limitations, assumptions, or failure modes of the authors own work.",
+dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Biomedical named entity disambiguation on standard public benchmarks (MedMentions, BC5CDR) with no human subjects, PII, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Trains bi-encoder and cross-encoder models (hyperparameters in Appendix) but reports neither hardware nor compute time/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"3Code and data available at https://github.com/
+HazyResearch/medical-ned-integration.","Page 1, Footnote 3",Provides a GitHub URL for released code and data without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P2,20,2021.findings-emnlp.388,2021,Findings,Cross-Domain Data Integration for Named Entity Disambiguation in Biomedical Text,https://aclanthology.org/2021.findings-emnlp.388.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Our evaluation is best interpreted as taxonomy-
+level dependency-guided attribution.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed after Section 5 Conclusion and before References.,12
+dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"The MAST event annotations are automatically
+produced and not fully human-validated.
+Cov-
+erage is reported but does not measure event-
+position correctness, and noisy positions may af-
+fect temporal-priority estimates and the inferred
+graph.","Pages 9-10, Limitations","States multiple concrete methodological limitations (automatic MAST event annotations, fixed tool outputs, LLM-judge noise) and their consequences (noisy temporal-priority estimates and inferred graph).",
+dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"Potential Risks.
+EDGE could be misused if
+graph-guided outputs are treated as deﬁnitive
+causal diagnoses. EDGE should be used as a diag-
+nostic aid with human review, especially in high-
+stakes agent deployments.","Page 10, Potential Risks & Ethical Considerations","Addresses potential misuse as definitive causal diagnosis in high-stakes agent deployments and LLM-judge bias/noise, recommending human review.",
+dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"Open-weight
+inference runs were executed on a SLURM-
+managed cluster partition equipped with NVIDIA
+A100 GPUs. Each evaluation job requested 4 A100
+GPUs on a single node with 256 GB of host mem-
+ory.","Page 38, Appendix Hardware and per-pass compute & Table 18",Reports both GPU hardware (4 NVIDIA A100 GPUs per job) and Table 18 mean wall-clock and GPU-hours per inference pass.,
+dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"Our use of both benchmarks falls within their orig-
+inal release terms, i.e., research-only evaluation of
+automatic failure-attribution methods.","Page 38, Appendix (and Page 10, Reproducibility GitHub URL)","Provides a GitHub URL and states benchmarks are used under ""original release terms, i.e., research-only evaluation"" without naming any specific license.",
+dev_70,2026-12-16,M. Iwaniuk,P2,67,2026.findings-emnlp.387,2026,Findings,EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems,https://aclanthology.org/2026.findings-emnlp.387.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,adequately_reported,Not applicable,"AI Assistance.
+We used AI assistants for parts
+of the implementation and manuscript preparation,
+including generating LaTeX code for tables and re-
+ﬁning text written by the authors. All AI-generated
+content was carefully reviewed and revised by the
+authors to ensure accuracy and clarity.","Page 10, AI Assistance","Explicitly discloses AI assistant use and scope (LaTeX table generation, text refinement, partial implementation) with author review.",
+dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Our evaluation is conducted on a single domain 
+(Project Gutenberg literary texts);","Page 10, Limitations (before References)",Dedicated standalone Limitations heading placed before Ethical Considerations and References.,10
+dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Our evaluation is conducted on a single domain 
+(Project Gutenberg literary texts); generalization 
+to domains with substantially different stylistic 
+characteristics such as informal social media text 
+or technical writing remains untested. All authors 
+in our dataset are nonfiction/fiction writers from 
+across different time periods; the method’s effec­
+tiveness for authors with highly distinctive or 
+contemporary styles remains to be validated.","Page 10, Limitations","States concrete scope/methodological limitations (single literary domain, treating authors as stylistically homogeneous, embedding metric content-entanglement) and consequences.",
+dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"Ethical Considerations
+Authorship style transfer carries ethical risks, as 
+models that reproduce a person’s writing style 
+could be used for impersonation, deception, or 
+other forms of misuse.","Page 10, Ethical Considerations","Identifies impersonation/deception misuse risks of authorship style transfer and recommends safeguards (transparency, consent for modeling living/private individuals).",
+dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"experiments were 
+conducted on a high-performance computing clus­
+ter with 5 × NVIDIA H100/A100/H200 GPUs.","Page 6, Section 4.4 (and Page 29, Appendix C.10)","Reports both GPU hardware (5x NVIDIA H100/A100/H200 GPUs) and wall-clock training costs (~2h per author for LoRA SFT, ~40 min on 1 GPU for target adaptation).",
+dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,1https://github.com/text-adaptation-saar/AuthorMix.git,"Page 1, Footnote 1 (and Page 10, Limitations)",Provides a GitHub URL for AuthorMix without naming a specific license for the released code or Project Gutenberg / LLaMA artifacts.,
+dev_70,2026-12-16,M. Iwaniuk,P3,65,2026.emnlp-main.2215,2026,Main,AuthorMix: Modular Authorship Style Transfer via Layer-wise Adapter Mixing,https://aclanthology.org/2026.emnlp-main.2215.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,not_reported,Not applicable,,Entire paper,No Limitations section and no discussion of limitations of the authors own work.,6
+dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,not_reported,Not applicable,,Entire paper,"No discussion of limitations, assumptions, or failure modes of the proposed RW-KD method.",
+dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Knowledge distillation for BERT/DistilBERT on GLUE benchmark with no human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Trains BERT/DistilBERT knowledge distillation models on GLUE without reporting hardware or training time/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,"Uses GLUE, BERT, DistilBERT, and MindSpore without naming any license or providing a code/data release link.",
+dev_70,2026-12-16,M. Iwaniuk,P2,19,2021.findings-emnlp.270,2021,Findings,RW-KD: Sample-wise Loss Terms Re-Weighting for Knowledge Distillation,https://aclanthology.org/2021.findings-emnlp.270.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+While our results are consistent across model
+scales, languages, and evaluation splits, three as-
+pects of the current design leave room for further
+investigation.","Page 10, Limitations (before References)",Dedicated standalone Limitations heading placed before References.,8
+dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Corpus scope.
+Both MSCD and MUStARD++
+consist of performative television speech.
+The
+acoustic profiles in §4 therefore reflect the speech
+contexts represented in these benchmarks and may
+not fully generalise to spontaneous everyday inter-
+action.","Page 10, Limitations",Identifies concrete corpus scope limitation (performative TV speech) and consequence (acoustic profiles may not generalize to spontaneous everyday interaction).,
+dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Evaluates existing public TV speech sarcasm benchmarks (MSCD, MUStARD++) with no new human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"All experiments are conducted using the ms-swift
+framework (Zhao et al., 2025) with a vLLM back-
+end (Kwon et al., 2023), running on two NVIDIA
+H100 GPUs.","Page 4, Section 2.6 Implementation Details","Reports GPU hardware (two NVIDIA H100 GPUs) but omits runtime, GPU-hours, or compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,"Uses MSCD, MUStARD++, Qwen2.5-Omni, Qwen3-Omni, and Gemini 3 Flash Preview without naming any license or repository link.",
+dev_70,2026-12-16,M. Iwaniuk,P3,69,2026.findings-emnlp.1464,2026,Findings,When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection,https://aclanthology.org/2026.findings-emnlp.1464.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,not_reported,Not applicable,,Entire paper,"Includes Section 9 Future Work on Page 9, but no Limitations heading or discussion of limitations of the authors own attack.",8
+dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,not_reported,Not applicable,,Entire paper,"Future Work only proposes extensions without identifying methodological assumptions, scope boundaries, or failure modes.",
+dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,not_reported,Non-compliant,,"Entire paper (see Page 9, Section 7.1 Human Evaluation)","Develops black-box adversarial attacks (dual-use) and conducts human evaluation with 3 judges, without any ethics, misuse, or human-subject discussion.",
+dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,"Trains/attacks BERT and LSTM models and reports query budgets, but omits hardware and wall-clock runtime/compute.",
+dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"1Code
+and
+adversarial
+examples
+available
+at:
+https://github.com/RishabhMaheshwary/query-attack","Page 2, Footnote 1",Provides a GitHub URL for code and adversarial examples without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P2,14,2021.emnlp-main.661,2021,Main,A Strong Baseline for Query Efficient Attacks in a Black Box Setting,https://aclanthology.org/2021.emnlp-main.661.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Due to compute constraints, LangProBe is not able
+to include more language programs (e.g., program-
+of-thought) and datasets (e.g., SWE-bench), which
+could allow more insightful observations.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed after Section 8 Conclusion and before References.,9
+dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Due to compute constraints, LangProBe is not able
+to include more language programs (e.g., program-
+of-thought) and datasets (e.g., SWE-bench), which
+could allow more insightful observations. Lang-
+ProBe does not run full evaluation on the newest
+reasoning models, like DeepSeek-R1 or OpenAI
+o3-mini, also due to budget constraint.","Page 9, Limitations","States concrete scope limitations (exclusion of program-of-thought, SWE-bench, and newest reasoning models due to compute/budget constraints) and their impact on benchmark insights.",
+dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Benchmarking DSPy language programs on existing open-source datasets with no human subjects, sensitive data collection, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"2Cost for OpenAI’s models are from (OpenAI, 2025) and
+for Meta’s Llama models are from (Amazon Web Services,
+2025).","Page 3, Figure 2 & Footnote 2","Reports API providers (OpenAI, AWS Bedrock for Llama) and quantitative Total Inference Cost in USD ($0.25-$32) across configurations.",
+dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,adequately_reported,Not applicable,"License: Apache 2.0
+SweBenchVerifiedAnnotation (NLP, 2024)","Page 13, Appendix B Dataset Descriptions","Explicitly lists licenses (Apache 2.0, MIT, etc.) for the benchmark datasets in Appendix B.",
+dev_70,2026-12-16,M. Iwaniuk,P1,60,2025.findings-emnlp.1172,2025,Findings,LangProBe: a Language Program Benchmark,https://aclanthology.org/2025.findings-emnlp.1172.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Our evaluation primarily focused on assessing the
+impact of the proposed adaptive policy on simul-
+taneous translation using BLEU vs. AL and NLL
+vs. AL curves.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed before Ethics Statement and References.,8
+dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"However, we acknowledge that
+intrinsic evaluations of the policy model itself are
+lacking, and further investigation in this area is nec-
+essary to guide improvements. We provided only
+a limited exploration of modeling variations for
+the policy model, leaving room for more in-depth
+analysis and enhancements. It’s worth noting that
+while the threshold parameter λ controls latency, it
+doesn’t have a direct one-to-one relationship with
+latency, as is the case with the fixed wait-k policy.","Page 9, Limitations","Identifies concrete methodological limitations (lack of intrinsic policy evaluation, threshold lambda lacking direct 1-to-1 latency mapping) and implications.",
+dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,explicitly_reported_inadequate,Not applicable,"Ethics Statement
+After careful review, to the best of our knowledge,
+we have not violated the ACL Ethics Policy.","Page 9, Ethics Statement",Low-risk simultaneous machine translation (practice_applies=false); Ethics Statement is a bare boilerplate compliance assertion.,
+dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Trains and evaluates simultaneous translation models without reporting hardware or compute time/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"1The
+code
+is
+available
+at
+https://github.com/
+lbzhao970/DaP-SiMT","Page 5, Footnote 1",Provides a GitHub URL for released code without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P1,34,2023.emnlp-main.293,2023,Main,Adaptive Policy with Wait-k Model for Simultaneous Translation,https://aclanthology.org/2023.emnlp-main.293.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+The proposed TreePiece technique, while evaluated
+on TOPv2 dataset, is not intrinsically bound to it.","Page 6, Limitations (before References)",Dedicated standalone Limitations heading placed before Ethics Statement and References.,8
+dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Additionally, our approach em-
+ploys standard autoregressive decoding for sub-
+tree generation, neglecting the exploration of even
+more efficient decoding techniques. Lastly, our
+current tokenization algorithm may introduce out-
+of-vocabulary (OOV) tokens; while we proposed
+effective ways to reduce OOV rates, it however
+cannot fully eliminate the OOV phenomena.","Page 6, Limitations","States concrete scope and algorithmic limitations (task-oriented NLU focus, standard AR decoding for subtrees, inability to eliminate OOV tokens).",
+dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,adequately_reported,Not applicable,"However, it is crucial
+to acknowledge that, similar to many other tok-
+enization algorithms, our approach may introduce
+biases from the training data into vocabulary and
+tokenization patterns. Consequently, practitioners
+needs to be mindful of this when curating the train-
+ing corpus before utilizing our method.","Page 6, Ethics Statement",Low-risk semantic parsing tokenization on TOPv2 (practice_applies=false); voluntary Ethics Statement identifies training-data bias in vocabulary and recommends corpus curation.,
+dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"latency of all models on both CPU and NVIDIA V100 32 GB GPU, and report the averaged milliseconds
+over all test samples.","Page 4, Table 1 & Caption",Reports both hardware (CPU and NVIDIA V100 32 GB GPU) and quantitative averaged latency in milliseconds per test sample.,
+dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,"Uses the TOPv2 dataset without naming any license, terms of use, or code release link.",
+dev_70,2026-12-16,M. Iwaniuk,P3,39,2023.findings-emnlp.740,2023,Findings,Treepiece: Faster Semantic Parsing via Tree Tokenization,https://aclanthology.org/2023.findings-emnlp.740.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+While our proposed method demonstrates signif-
+icant improvements, there are a few areas for po-
+tential refinement.","Page 10, Limitations (before References)",Dedicated standalone Limitations heading placed before Ethical Considerations and References.,10
+dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"One consideration is the time
+required for the large model to process the prefer-
+ence agent’s output before the first token can be
+generated. This could lead to a slightly higher Time
+to First Token (TTFT) at inference time.","Page 10, Limitations","Identifies concrete methodological trade-offs (extra inference step for rule generation, thinking tokens) and consequences (higher TTFT, longer outputs, extra compute cost).",
+dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"Similarly, we will not release the agent fine-
+tuned on the Enron email corpus. This decision
+was made to ensure that our models are not used to
+impersonate the senders in the Enron email corpus
+without their explicit permission. We believe that
+releasing such a model could potentially infringe
+upon the privacy rights of the individuals involved.","Page 10, Ethical Considerations",Addresses privacy/impersonation risks of Enron email personalization by withholding fine-tuned agent weights and enforcing license terms.,
+dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"Experiments were run on NVIDIA 8xH100 nodes,
+for Llama 70B inference and generations. Finetun-
+ing was tested on both NVIDIA A5000 (to simu-
+late consumer infrastructure) and NVIDIA A100
+GPUs.","Page 21, Appendix G Compute Infrastructure","Reports GPU hardware (NVIDIA 8xH100, A5000, A100) without runtime, GPU-hours, or compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,adequately_reported,Not applicable,"Both
+datasets
+used
+in
+this
+research
+will
+be
+re-
+leased under the Creative Commons Attribution-
+NonCommercial 4.0 International (CC BY-NC 4.0)
+license.","Page 10, Ethical Considerations (Dataset Licensing and Attribution)",Explicitly names CC BY-NC 4.0 license for both released datasets and documents upstream dataset terms.,
+dev_70,2026-12-16,M. Iwaniuk,P1,44,2024.emnlp-main.200,2024,Main,Unsupervised Human Preference Learning,https://aclanthology.org/2024.emnlp-main.200.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+We believe that the major contributions in this pa-
+per would become more convincing as the size of
+the PLM increases, whereas the models used for ex-
+periments in this paper (i.e., GPT-2 and 1.3B OPT)
+may not be large enough compared to the large-
+scale LMs recently announced (e.g., OPT 175B).","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed before Ethics Statement and References.,8
+dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"The performance of AlphaTuning on 1.3B OPT
+becomes better than that of PTQ(WFT), but infe-
+rior to that of the full fine-tuning. We suspect such
+results might result from insufficient search of an
+appropriate training recipe for AlphaTuning.","Page 9, Limitations",States concrete experimental scope limits (GPT-2 and 1.3B OPT vs 175B) and failure mode (underperforms full fine-tuning on 1.3B OPT due to insufficient hyperparameter search).,
+dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,adequately_reported,Not applicable,"Despite their
+astonishing advantages, it is well known that large
+LMs have severe and challenging limitations for
+deployment to user applications, such as biased
+and toxic expression, hallucination, too heavy en-
+ergy consumption, and carbon emission (Weidinger
+et al., 2021). Our work aims to address the energy
+issue of large LMs in terms of inference and de-
+ployment.","Page 9, Ethics Statement",Low-risk quantization/adaptation study (practice_applies=false); voluntary Ethics Statement discusses energy/carbon footprint and deployment risks of LLMs.,
+dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Runs quantization and adaptation experiments on GPT-2 and OPT-1.3B without reporting hardware or training/inference runtime.,
+dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,"Uses GPT-2, OPT, and downstream NLP datasets without naming any license or providing a code release URL.",
+dev_70,2026-12-16,M. Iwaniuk,P1,30,2022.findings-emnlp.240,2022,Findings,AlphaTuning: Quantization-Aware Parameter-Efficient Adaptation of Large-Scale Pre-Trained Language Models,https://aclanthology.org/2022.findings-emnlp.240.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+While our findings provide valuable insights, sev-
+eral limitations remain and offer opportunities for
+future research.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed before Acknowledgments and References.,9
+dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Fact frequency is approximated using the Dolma
+corpus (Soldaini et al., 2024) in this study. How-
+ever, LLama-2 models may incorporate a larger
+and more diverse pretraining dataset, potentially
+leading to some discrepancies between these ap-
+proximated fact frequencies and their actual fre-
+quencies.","Pages 9-10, Limitations","Identifies concrete methodological assumptions (12 relations, 5 languages, LLaMA-2 focus, Dolma frequency proxy) and potential discrepancies in results.",
+dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Mechanistic interpretability of relation-specific neurons in LLaMA-2/Gemma-7B on factual knowledge with no human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"run all experiments on NVIDIA RTX A6000
+GPUs.","Page 24, Appendix","Reports GPU hardware (NVIDIA RTX A6000 GPUs) without runtime, GPU-hours, or compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"https://github.com/
+cisnlp/relation-specific-neurons.","Page 1-2, Introduction",Provides a GitHub URL for released code and data without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P3,51,2025.emnlp-main.52,2025,Main,On Relation-Specific Neurons in Large Language Models,https://aclanthology.org/2025.emnlp-main.52.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"7
+Limitations
+We only evaluated the performance of the compet-
+ing methods on datasets in the English,","Page 9, Section 7 Limitations (before References)","Dedicated numbered section titled ""7 Limitations"" placed before References.",9
+dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"We only evaluated the performance of the compet-
+ing methods on datasets in the English, due to the
+lack of fine-grained emotion classification datasets
+in languages other than English,which potentially
+introduced language and cultural biases.","Page 9, Section 7 Limitations","States concrete scope limitation (English-only datasets) and consequence (potential language and cultural biases, plus unaddressed demographic fairness).",
+dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,not_reported,Non-compliant,,"Entire paper (see Page 6, Section 4.1 Datasets & Page 9, Limitations)","Evaluates on sensitive clinical/social-media datasets (CancerEmo from an online cancer survivors network, GoEmotions Reddit comments, EmoInt tweets) with no ethics or privacy discussion.",
+dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Trains SEAN-GNN and PLM baselines on 6 emotion datasets without reporting hardware or runtime/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,Uses 6 emotion datasets and BERT/RoBERTa/ELECTRA without naming any license or providing a code release URL.,
+dev_70,2026-12-16,M. Iwaniuk,P2,45,2024.emnlp-main.162,2024,Main,Message Passing on Semantic-Anchor-Graphs for Fine-grained Emotion Representation Learning and Classification,https://aclanthology.org/2024.emnlp-main.162.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"7
+Limitations and Ethical Considerations","Page 9, Section 7 Limitations and Ethical Considerations / 7.1 Limitations (before References)","Dedicated numbered section ""7 Limitations and Ethical Considerations"" with subsection ""7.1 Limitations"" placed before References.",11
+dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"The scope of our findings is confined to
+LLMs conditioned on backstories and limited
+to structured survey questionnaires without
+encompassing any free-form responses.","Page 9, Section 7.1 Limitations","Identifies concrete scope and technical limitations (structured survey questionnaires only, training data bias propagation, contextual binding variability, high compute cost).",
+dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"There is an ongoing
+concern regarding the ethical use of virtual
+personas,
+especially
+regarding
+privacy,
+consent, and the potential for misuse in
+scenarios like deep fakes or manipulation in
+political and social spheres.","Pages 9-10, Sections 7.1 Ethical Concerns & 7.2 Societal Impact","Discusses privacy, consent, deep fakes, public-opinion manipulation, and need for ethical oversight in virtual persona generation.",
+dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,"Runs Llama-3-70B, Mixtral-8x22B, and GPT-4o inference (via vLLM) without reporting hardware specs or runtime/compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"Our code is available at
+https://github.com/CannyLab/anthology.","Page 1, Abstract",Provides a GitHub URL for released code without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P3,43,2024.emnlp-main.1110,2024,Main,Virtual Personas for Language Models via an Anthology of Backstories,https://aclanthology.org/2024.emnlp-main.1110.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"10
+Limitations
+We acknowledge several discrepancies between
+our datasets and real-world user behavior.","Page 10, Section 10 Limitations (before References)","Dedicated numbered section titled ""10 Limitations"" placed before References.",9
+dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"The
+datasets predominantly feature English-language,
+U.S.-centric web interactions, restricting our analy-
+sis to this speciﬁc demographic. In contrast, real-
+world users frequently navigate multiple applica-
+tions, adapt their goals on the ﬂy, and exhibit vary-
+ing levels of digital literacy, resulting in more com-
+plex and unpredictable interaction patterns.","Page 10, Section 10 Limitations","States concrete dataset/platform scope limits (English/U.S.-centric, Mind2Web single-website, Android/web only) and consequences for real-world generalization.",
+dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"Our research, which aims to interpret user intent
+from UI interactions, inherently involves sensitive
+data. We particularly study small models that can
+run on-device, thereby reducing some of the pri-
+vacy risks associated with transmitting data to exter-
+nal servers.","Page 10, Section 9 Ethical Considerations & Risks",Addresses user privacy in sensitive UI interaction data (mitigated via on-device small models) and misalignment risks in autonomous agents.,
+dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Fine-tunes small models and evaluates MLLMs without reporting hardware specs or training/inference runtime.,
+dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,Uses UI interaction datasets and MLLMs without naming any license for the assets used or released.,
+dev_70,2026-12-16,M. Iwaniuk,P1,53,2025.emnlp-main.949,2025,Main,"Small Models, Big Results: Achieving Superior Intent Extraction through Decomposition",https://aclanthology.org/2025.emnlp-main.949.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Our work focuses on the efficiency and efficacy of
+training LLMs using SMoE.","Page 6, Limitations (before References)",Dedicated standalone Limitations heading placed before Ethics Statement and References.,8
+dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Despite the encourag-
+ing results, our experiments are conducted only on
+medium-scale datasets with a small TransformerXL
+due to computation limitations. Thus, further em-
+pirical evaluations are required to validate the scal-
+ability of HyperRouter and other SMoE strategies
+on recent LLMs and larger datasets.","Page 6, Limitations",Identifies concrete scale limitation (medium-scale datasets and small TransformerXL due to compute limits) and consequence (unvalidated scalability to large LLMs).,
+dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,adequately_reported,Not applicable,"Despite encouraging results, training large-scale
+LLMs is inevitably costly and requires extensive
+computational resources, which need to be properly
+managed. Moreover, our work used data collected
+on the web, which has been known to suffer from
+gender and racial biases and requires additional
+efforts to mitigate its negative impacts.","Page 6, Ethics Statement","Low-risk SMoE routing architecture (practice_applies=false); voluntary Ethics Statement discusses compute resource costs, web-data biases, and LLM misuse.",
+dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"were conducted on a single A40 or A100
+GPU, while the finetuning experiments were con-
+ducted on a single GeForce RTX 3090 GPU.","Page 9, Appendix","Reports GPU hardware (single A40/A100 GPU; single GeForce RTX 3090 GPU) without training runtime, GPU-hours, or compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"https://github.com/
+giangdip2410/HyperRouter.","Page 1, Introduction",Provides a GitHub URL for released implementation without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P3,32,2023.emnlp-main.351,2023,Main,HyperRouter: Towards Efficient Training and Inference of Sparse Mixture of Experts,https://aclanthology.org/2023.emnlp-main.351.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+1) The creation of GraphNarrative and the sentence
+trimming method leverage an existing mapping be-
+tween the knowledge graph entities and Wikipedia
+entities.","Page 10, Limitations (before References)",Dedicated standalone Limitations heading placed before Ethics Statement and References.,10
+dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"2) The sen-
+tence trimming approach may introduce grammati-
+cal errors into generated sentences. 3) The method
+focuses on describing the content of an input graph
+only, without considering context information such
+as neighboring entities in the knowledge graph.","Page 10, Limitations","Lists 6 concrete methodological limitations (KG-Wikipedia mapping requirement, grammatical errors from trimming, lack of neighbor context, binary-only relations, middle-token hallucinations) and consequences.",
+dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,adequately_reported,Not applicable,"Given that our
+research focuses on producing natural language de-
+scriptions of knowledge graphs, we are particularly
+aware of the potential misuse of our method for the
+generation of false, deceptive, biased or unfair con-
+tents. Particularly, our sentence trimming method
+aims to minimize such potential misuse by aiding
+in reducing hallucinations.","Page 10, Ethics Statement","Low-risk graph-to-text NLG on Freebase/Wikipedia (practice_applies=false); voluntary Ethics Statement discusses deceptive content misuse, IP rights, AI labeling, and Wikipedia bias.",
+dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Trains graph-to-text models on GraphNarrative without reporting hardware specs or training time/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"trained models are released at https:
+//github.com/idirlab/graphnarrator.","Page 1, Abstract","Provides a GitHub URL for dataset, code, and trained models without naming any license or terms of use.",
+dev_70,2026-12-16,M. Iwaniuk,P2,35,2023.emnlp-main.770,2023,Main,Hallucination Mitigation in Natural Language Generation from Large-Scale Open-Domain Knowledge Graphs,https://aclanthology.org/2023.emnlp-main.770.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,explicitly_reported_inadequate,Not applicable,"We are aware that the assumptions used to test
+the UID principle, which we have adopted from
+Genzel and Charniak’s seminal work (2002)—i.e.,
+that context informativeness increases as strongly
+as sentence entropy as discourse is built up—can
+be controversial.","Page 5, Section 6 Conclusion",Discusses a methodological assumption/limitation inline inside Conclusion without a dedicated Limitations heading.,8
+dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,adequately_reported,Not applicable,"We are aware that the assumptions used to test
+the UID principle, which we have adopted from
+Genzel and Charniak’s seminal work (2002)—i.e.,
+that context informativeness increases as strongly
+as sentence entropy as discourse is built up—can
+be controversial.","Page 5, Section 6 Conclusion",Explicitly states a concrete theoretical assumption (that context informativeness increases as strongly as sentence entropy) and notes its controversial validity.,
+dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Corpus linguistics study of uniform information density on MapTask/PhotoBook dialogues with no human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"Parallelization
+over four GPUs was implemented for the ﬁnetuning
+of GPT-2. All information content computations
+were executed using used a single GPU. The GPU
+nodes are GPU GeForce 1080Ti, 11GB GDDR5X,","Page 12, Appendix F Computing Infrastructure","Reports GPU hardware (4x GeForce 1080Ti 11GB) without training/inference duration, GPU-hours, or compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"1Code and statistical analysis are available at https://
+github.com/dmg-illc/uid-dialogue.","Page 1, Footnote 1",Provides a GitHub URL for released code and analysis without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P1,12,2021.emnlp-main.652,2021,Main,Is Information Density Uniform in Task-Oriented Dialogues?,https://aclanthology.org/2021.emnlp-main.652.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,not_reported,Not applicable,,Entire paper,No Limitations heading and no identifiable discussion of limitations of the authors own work.,7
+dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,not_reported,Not applicable,,Entire paper,"No discussion of limitations, assumptions, or failure modes of the authors own domain adaptation method.",
+dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Domain adaptation of RoBERTa on TechQA and AskUbuntu with no human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Pre-trains and fine-tunes RoBERTa-large without reporting hardware specs or training time/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,"Uses TechQA, AskUbuntu, and RoBERTa-large without naming any license or providing a code release URL.",
+dev_70,2026-12-16,M. Iwaniuk,P3,6,2020.emnlp-main.440,2020,Main,Multi-Stage Pre-training for Low-Resource Domain Adaptation,https://aclanthology.org/2020.emnlp-main.440.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,explicitly_reported_inadequate,Not applicable,"although our approach improves agent’s
+stop ability, the performance is still seriously lim-
+ited by the wrong stop problem.","Page 5, Section 3.4",Discusses a limitation inline in Section 3.4 without a dedicated Limitations heading.,7
+dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,adequately_reported,Not applicable,"Row 2 shows the stop branch has about 30%
+chance to stop at the right position when the agent
+is on the right path. Second, The performance in
+Row 3 is much greater than that in Row 1, indicat-
+ing that although our approach improves agent’s
+stop ability, the performance is still seriously lim-
+ited by the wrong stop problem.","Page 5, Section 3.4",Identifies concrete failure mode (stop branch has ~30% accuracy; wrong-stop problem) and its impact on overall VLN performance.,
+dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Urban vision-language navigation on Touchdown benchmark with no human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,not_reported,Not applicable,,Entire paper,Trains VLN models on Touchdown without reporting hardware specs or training time/budget.,
+dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,Uses Touchdown dataset (citing upstream repo) without naming any license or releasing own code/data.,
+dev_70,2026-12-16,M. Iwaniuk,P1,9,2020.findings-emnlp.62,2020,Findings,Learning to Stop: A Simple yet Effective Approach to Urban Vision-Language Navigation,https://aclanthology.org/2020.findings-emnlp.62.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"6
+Limitations
+6.1
+Controlled Synthetic Setting","Page 9, Section 6 Limitations (before References)","Dedicated numbered section titled ""6 Limitations"" placed before Section 7 Ethical Considerations and References.",10
+dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"This design
+provides explicit normative ground truth and en-
+ables clean analysis of specific reasoning primi-
+tives, but it also makes the evaluation substantially
+simpler and more scaffolded than most real-world
+causal reasoning problems,","Page 9, Section 6.1-6.3 Limitations","States multiple concrete scope/methodological limitations (synthetic deterministic SCMs, templated artifacts, excluded counterfactual/latent confounding, statelessness) and consequences.",
+dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,adequately_reported,Not applicable,"Accordingly, benchmark performance should not
+be treated as evidence that a model is suitable
+for deployment in consequential domains such as
+healthcare, law, or policy.","Page 9, Section 7 Ethical Considerations",Synthetic causal reasoning benchmark with no human subjects or personal data (practice_applies=false); voluntary Ethical Considerations warns against misinterpreting benchmark scores for high-stakes deployment.,
+dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,NVIDIA H100 SXM 80GB,"Page 14, Appendix B.1 Models and Configurations","Reports GPU hardware (NVIDIA H100 SXM 80GB) without runtime, GPU-hours, or compute budget.",
+dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"2Code and datasets available at https://github.com/
+JinyueF/CausalPrism.","Page 2, Footnote 2",Provides a GitHub URL for released code and datasets without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P1,70,2026.findings-emnlp.1294,2026,Findings,CausalPrism: Component-Level Evaluation of Intervention-Based Causal Reasoning in Large Language Models,https://aclanthology.org/2026.findings-emnlp.1294.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,explicitly_reported_inadequate,Not applicable,"Abstract Meaning Representations were designed
+to describe the meaning of English sentences. As
+such they are heavily biased towards English.","Page 9, Section 6 Conclusion",Discusses English-centric bias of AMRs and BLEU limitations inline inside Conclusion without a dedicated Limitations heading.,9
+dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,adequately_reported,Not applicable,"The structure of AMRs
+is also inﬂuenced by English syntax.","Page 9, Section 6 Conclusion",Identifies concrete structural bias of English-centric AMRs and illustrates cross-lingual divergence consequences.,
+dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,not_reported,Non-compliant,,"Entire paper (see Pages 8-9, Table 3 Human Evaluation)","Conducts human evaluation with native speakers across languages without any ethics, consent, or compensation discussion.",
+dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"We train using 8
+GPUs. The overall training time varies depending
+on the amount of training data available. Overall,
+we train for about a day and a half to two days,","Page 13, Appendix A.1 Model Training Details","Reports GPU count (8 GPUs, though GPU model omitted) and wall-clock training duration (1.5-2 days for baseline, ~0.5 day for multilingual).",
+dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,not_reported,Not applicable,,Entire paper,"Uses AMR, XLM, CCNet, and JAMR without naming any license or releasing own code/models.",
+dev_70,2026-12-16,M. Iwaniuk,P1,4,2020.emnlp-main.231,2020,Main,Multilingual AMR-to-Text Generation,https://aclanthology.org/2020.emnlp-main.231.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,explicitly_reported_inadequate,Not applicable,"Our work shows that debiasing sometimes
+increases the information available about bias in
+the representations, albeit in the context of dataset
+bias rather than social bias.","Page 9, Section 6 Discussion and Conclusion",Notes scope restriction to dataset bias rather than social bias inline inside Discussion and Conclusion without a dedicated Limitations heading.,8
+dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,adequately_reported,Not applicable,"Our work shows that debiasing sometimes
+increases the information available about bias in
+the representations, albeit in the context of dataset
+bias rather than social bias.","Page 9, Section 6 Discussion and Conclusion",States concrete scope restriction (dataset bias vs. social bias) and methodological implication (debiasing methods are a bad proxy for unbiased representations).,
+dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Probing dataset biases in NLI/fact-verification models (MNLI, FEVER, QQP) with no human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"To train all models, we have used single instances
+of NVIDIA GeForce RTX 2080 Ti, with an av-
+erage training time of 1–7 hours.","Page 12, Appendix A.4 Training Details",Reports both GPU hardware (NVIDIA GeForce RTX 2080 Ti) and average training time (1-7 hours).,
+dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"code and data are available at: https://github.
+com/technion-cs-nlp/bias-probing.","Page 1, Introduction",Provides a GitHub URL for released code and data without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P3,15,2021.emnlp-main.116,2021,Main,Debiasing Methods in Natural Language Understanding Make Bias More Accessible,https://aclanthology.org/2021.emnlp-main.116.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"7
+Limitations
+We acknowledge two main limitations of our work:
+the number of languages included and the con-
+straints of the correlation analysis.","Page 9, Section 7 Limitations (before References)","Dedicated numbered section titled ""7 Limitations"" placed before Acknowledgements and References.",9
+dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"Addition-
+ally, correlation analysis provides only a partial
+understanding of these impacts; more robust analy-
+ses could yield stronger trends.","Page 9, Section 7 Limitations",States concrete scope/methodological limitations (small language set due to ethical permissions and avoiding pretraining overlap; partial understanding from correlation analysis).,
+dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"Ethically, we
+chose to work only with languages for which we
+had explicit permission to use available data for
+research purposes.","Page 9, Section 7 Limitations & Acknowledgements",Uses Indigenous/under-resourced speech recordings; documents explicit permission from language communities/custodians and prior approval.,
+dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"All training was conducted on a
+Nvidia A100 GPU for at most 5h for each model.","Page 5, Section 4.3 Frameworks",Reports both GPU hardware (Nvidia A100 GPU) and maximum training time (at most 5h per model).,
+dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,https://github.com/eleferrand/ASR_poly/tree/main,"Page 5, Footnote 5 (and Page 9, Limitations)",Provides a GitHub URL for partition script and notes research-purpose data permission without naming any specific license.,
+dev_70,2026-12-16,M. Iwaniuk,P1,49,2024.findings-emnlp.166,2024,Findings,Are modern neural ASR architectures robust for polysynthetic languages?,https://aclanthology.org/2024.findings-emnlp.166.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"Limitations
+Our work focuses on only two languages spoken
+within the United States.","Page 9, Limitations (before References)",Dedicated standalone Limitations heading placed before Ethics Statement and References.,10
+dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,adequately_reported,Compliant,"We acknowledge that our as-
+sumption may not necessarily hold true in the face
+of more fine-grained regional differences","Pages 9-10, Limitations",Identifies concrete methodological assumptions (comparable dialect/accent distributions across corpora; omitting phonological/pragmatic annotations) and consequences (undiagnosed corpus mismatches).,
+dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,true,adequately_reported,Compliant,"Ethics Statement
+This study was conducted exclusively on secondary
+data, and did not require human experiments. We
+did not access any information that could uniquely
+identify individuals within each corpus, as the orig-
+inal authors de-identified all speakers as outlined
+in the documentation of each data set. We did not
+collect any of the data used in this work, but note
+that all participants in the corpora had explicitly
+consented to sharing the data analyzed in our study.","Page 10, Ethics Statement","Addresses human speech corpus privacy (de-identification, no PII access) and verifies explicit participant consent in source corpora.",
+dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"We run
+experiments on three v100 GPUs, on which hyper-
+parameter search took about 8 hours and training
+took about 2 hours.","Page 4, Section 4","Reports both GPU hardware (three v100 GPUs) and wall-clock durations (8h hyperparameter search, 2h training).",
+dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,adequately_reported,Not applicable,"Both CallHome English
+and CallHome Spanish are made available under
+the LDC User Agreement for Non-Members. The
+Bangor Miami corpus is made available under the
+GNU General Public License version 3 or later.","Page 2, Section 3",Explicitly names the LDC User Agreement for Non-Members (CallHome) and GNU GPLv3+ (Bangor Miami) for all three primary corpora.,
+dev_70,2026-12-16,M. Iwaniuk,P2,52,2025.emnlp-main.1189,2025,Main,Does Context Matter? A Prosodic Comparison of English and Spanish in Monolingual and Multilingual Discourse Settings,https://aclanthology.org/2025.emnlp-main.1189.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
+dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I1_limitations_section,Dedicated Limitations section (Structural),True,true,adequately_reported,Compliant,"11
+Limitations
+Our preliminary conclusions about human-machine
+correspondence sketch the avenue for future devel-
+opments.","Page 10, Section 11 Limitations (before References)","Dedicated numbered section titled ""11 Limitations"" placed after Section 10 Ethics Statement and before References.",9
+dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),True,true,explicitly_reported_inadequate,Non-compliant,"The main limitations con-
+cern limitations in the BLM development, in the
+range of examined architectures and the level of
+internal analysis, and in the range of cognitive con-
+cepts investigated. BLMs are being developed with
+larger-scale multi-linguality and greater variety of
+linguistic phenomena. Work is also planned to
+study how they affect internal layers of LLMs.","Page 10, Section 11 Limitations","Lists broad areas of future expansion (multilinguality, architectures, internal layers, cognitive concepts) without explaining concrete methodological assumptions or consequences for validity.",
+dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,explicitly_reported_inadequate,Not applicable,"10
+Ethics Statement
+To the best of our knowledge, there are no ethics
+concerns with this paper.","Page 10, Section 10 Ethics Statement",Synthetic linguistic generalization task on ChatGPT-4 (practice_applies=false); Ethics Statement is a bare boilerplate denial.,
+dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,explicitly_reported_inadequate,Not applicable,"We use ChatGPT-4 (between the 28th
+and the 30th of September, 2023).","Page 8, Section 6 Quantitative Analysis","Names the commercial model (ChatGPT-4) without reporting runtime, token counts, or API cost.",
+dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"https://github.com/
+CLCL-Geneva/BLM-ChatGPTInteractions.","Page 8, Section 6",Provides a GitHub URL for interaction logs without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P2,37,2023.findings-emnlp.546,2023,Findings,"Blackbird language matrices (BLM), a new task for rule-like generalization in neural networks: Can Large Language Models pass the test?",https://aclanthology.org/2023.findings-emnlp.546.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,"Uses ChatGPT-4 as the experimental subject and for prototype transformation, with no disclosure of AI assistance for manuscript writing/coding.",
+dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I1_limitations_section,Dedicated Limitations section (Structural),False,true,not_reported,Not applicable,,Entire paper,No Limitations section and no discussion of limitations of the authors own work.,7
+dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I2_specific_limitation,Specific limitation & consequence (Substantive),False,true,not_reported,Not applicable,,Entire paper,Section 5 Discussion critiques prior alignment evaluations without stating limitations of the authors own study.,
+dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I3_ethical_risks,Ethical considerations & potential risks,True,false,not_applicable,Not applicable,,Entire paper,"Multilingual encoder alignment on mBERT/XLMR and standard benchmarks with no human subjects, sensitive data, or ethics statement.",
+dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I4_computational_budget,Compute time/budget & hardware infrastructure,False,true,adequately_reported,Not applicable,"on a single RTX
+TITAN for around 18 hours.","Page 3, Section 3",Reports both GPU hardware (single RTX TITAN) and training duration (~18 hours).,
+dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I5_asset_licensing,Artifact licensing & terms of use,False,true,explicitly_reported_inadequate,Not applicable,"Code
+is
+available
+at
+https://github.com/
+shijie-wu/crosslingual-nlp.","Page 1, Abstract / Intro",Provides a GitHub URL for released code without naming any license or terms of use.,
+dev_70,2026-12-16,M. Iwaniuk,P2,2,2020.emnlp-main.362,2020,Main,Do Explicit Alignments Robustly Improve Multilingual Encoders?,https://aclanthology.org/2020.emnlp-main.362.pdf,I6_ai_assistance,AI writing/coding assistance disclosure,False,true,not_reported,Not applicable,,Entire paper,No disclosure of AI writing or coding assistance for the manuscript.,
