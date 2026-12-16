@@ -30,7 +30,7 @@ Terminy: **2.12** raport z fazy 2 · **16.12** anotacja dev_70 · **5.01** anota
 ## Próbka auto_1400 (seria automatyczna, W2–W4)
 
 - [x] Pobrać i sparsować 1 050 nowych prac (Borycki, W2): `02_draw_sample.py --split auto_1400 --download-only`, potem `03_parse.py`. (`1 400/1 400` PDF-ów, `1 388` `ok` w `results/parse/auto_1400_parse_diagnostics.csv`).
-- [ ] Uruchomić zamrożony ewaluator na auto_1400 (Iwaniuk, W4), koszt ok. $3,7. Łączny limit na LLM to $5–10. Nie robimy runu na całym korpusie ani batchowania kilku prac w jednym requeście.
+- [x] Uruchomić zamrożony ewaluator na auto_1400 (Iwaniuk, W4), koszt ok. $3,7. Łączny limit na LLM to $5–10. Nie robimy runu na całym korpusie ani batchowania kilku prac w jednym requeście. (`8 400` ocen / `1 400` prac w `runs/2026-12-15_auto_1400_meta--muse-ember-1.1-free_rubric-v2.0.0_noexamples_anon_effort-medium_rep1`, koszt `$0.854685`).
 
 ## Test_140 (24.12–6.01)
 
