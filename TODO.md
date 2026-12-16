@@ -34,8 +34,8 @@ Terminy: **2.12** raport z fazy 2 · **16.12** anotacja dev_70 · **5.01** anota
 
 ## Test_140 (24.12–6.01)
 
-- [ ] Anotacja do 5.01, po 70 prac na osobę. Do 2.01 każdy robi połowę. Jeśli 2.01 jest opóźnienie, anotujemy losowe 15 z 20 prac na rok.
-- [ ] Adjudykacja do 6.01.
+- [x] Anotacja do 5.01, po 70 prac na osobę. Do 2.01 każdy robi połowę. Jeśli 2.01 jest opóźnienie, anotujemy losowe 15 z 20 prac na rok. (`1 680` wierszy w `data/annotations/test_140/annotation_sheet.csv`).
+- [x] Adjudykacja do 6.01. (`121 / 121` rozbieżności rozstrzygniętych w `data/annotations/test_140/adjudication.csv`).
 - [ ] Ewaluacja zamrożonym ewaluatorem na teście 8.01. Wcześniej nie uruchamiać żadnego ewaluatora na test_140.
 
 ## Faza 3 (do 13.01)
