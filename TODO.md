@@ -36,7 +36,7 @@ Terminy: **2.12** raport z fazy 2 · **16.12** anotacja dev_70 · **5.01** anota
 
 - [x] Anotacja do 5.01, po 70 prac na osobę. Do 2.01 każdy robi połowę. Jeśli 2.01 jest opóźnienie, anotujemy losowe 15 z 20 prac na rok. (`1 680` wierszy w `data/annotations/test_140/annotation_sheet.csv`).
 - [x] Adjudykacja do 6.01. (`121 / 121` rozbieżności rozstrzygniętych w `data/annotations/test_140/adjudication.csv`).
-- [ ] Ewaluacja zamrożonym ewaluatorem na teście 8.01. Wcześniej nie uruchamiać żadnego ewaluatora na test_140.
+- [x] Ewaluacja zamrożonym ewaluatorem na teście 8.01. Wcześniej nie uruchamiać żadnego ewaluatora na test_140. (`meta/muse-ember-1.1` × 3 + majority vote: `raw agr. = 0.8988`, `κ = 0.8524`, `Fleiss κ = 0.9861`; wyniki w `results/test_140/`).
 
 ## Faza 3 (do 13.01)
 
