@@ -43,3 +43,4 @@ __pycache__/
 /docs/phase2/*.fdb_latexmk
 /docs/phase2/*.synctex.gz
 /docs/phase2/_sota_test.*
+.tmp.md

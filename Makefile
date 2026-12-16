@@ -4,7 +4,7 @@
 
 PY      := uv run python
 DATE    ?= $(shell date +%F)
-MODEL   ?= meta/muse-ember
+MODEL   ?= meta/muse-ember-1.1:free
 EFFORT  ?= medium
 SLUG     = $(subst /,--,$(MODEL))
 RUBRIC  ?= 2.0.0
@@ -67,7 +67,7 @@ pilot-llm-effort-low:            ## reasoning-effort ablation arm
 	$(PY) scripts/05_run_llm.py --split pilot_14 --model meta/muse-ember --reasoning-effort low
 
 eda-llm:                         ## automatic yearly series (350 papers)
-	$(PY) scripts/05_run_llm.py --split eda_350 --model meta/muse-ember
+	$(PY) scripts/05_run_llm.py --split eda_350 --model $(MODEL)
 
 ## make validate-run RUN=<run_id>
 validate-run:

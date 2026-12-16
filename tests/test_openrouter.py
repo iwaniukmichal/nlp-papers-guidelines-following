@@ -38,7 +38,7 @@ def ok_body(content=CONTENT):
 class ConfigTest(unittest.TestCase):
     def test_defaults_and_per_model_settings(self):
         cfg = load_llm_config()
-        self.assertEqual(cfg["model"], "meta/muse-ember")
+        self.assertEqual(cfg["model"], "meta/muse-ember-1.1:free")
         self.assertEqual(cfg["generation"]["temperature"], 0.0)
         self.assertEqual(cfg["generation"]["reasoning_effort"], "medium")
         self.assertTrue(cfg["input"]["anonymize"])
@@ -46,16 +46,16 @@ class ConfigTest(unittest.TestCase):
         self.assertEqual(cfg["routing"]["data_collection"], "deny")
 
     def test_cli_overrides_win(self):
-        cfg = load_llm_config(model="deepseek/deepseek-v4.1-flash", reasoning_effort="low", anonymize=False)
-        self.assertEqual(cfg["model"], "deepseek/deepseek-v4.1-flash")
+        cfg = load_llm_config(model="deepseek/deepseek-v4.1-flash-1214", reasoning_effort="low", anonymize=False)
+        self.assertEqual(cfg["model"], "deepseek/deepseek-v4.1-flash-1214")
         self.assertEqual(cfg["generation"]["reasoning_effort"], "low")
         self.assertFalse(cfg["input"]["anonymize"])
         self.assertEqual(cfg["routing"]["quantizations"], ["fp8", "bf16"])
-        self.assertIn("September", cfg["model_checkpoint"])
+        self.assertIn("2026-12-14", cfg["model_checkpoint"])
 
     def test_only_deepseek_is_secondary_and_quantization_only_there(self):
         cfg = load_llm_config()
-        self.assertEqual(cfg["secondary_models"], ["deepseek/deepseek-v4.1-flash"])
+        self.assertEqual(cfg["secondary_models"], ["deepseek/deepseek-v4.1-flash-1214"])
         self.assertNotIn("quantizations", cfg["routing"])  # muse-ember runs on Vertex (quantisation "unknown")
         self.assertFalse(any("gemini" in m for m in [cfg["default_model"], *cfg["secondary_models"],
                                                      *cfg.get("models", {}), *cfg.get("pricing", {})]))
